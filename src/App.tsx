@@ -1,10 +1,25 @@
-// src/App.tsx
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Root application component managing active view state inside
+ *               AppShell (prior to react-router-dom integration).
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
+
 import { useState } from 'react';
+
+import type { RouteId } from './types/navigation';
+
 import { AppShell } from './components/layout/AppShell';
 import { Card, PageHeader } from './components/ui';
-import type { RouteId } from './types/navigation';
-import Home from './pages/Home';
 import Contact from './pages/Contact';
+import Home from './pages/Home';
 import StyleGuide from './pages/StyleGuide';
 
 function ComingSoonPage({ title, sector }: { title: string; sector: string }) {

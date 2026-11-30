@@ -1,12 +1,25 @@
-// src/data/navigation.ts
-import type { Tone } from '../components/ui';
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  TypeScript types defining valid application route identifiers and
+ *               navigation item metadata.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
+
+import type { Tone } from './ui';
 
 export type RouteId =
   | 'home'
   | 'code'
+  | 'compass'
   | 'cosmos'
   | 'constellations'
-  | 'compass'
   | 'contact'
   | 'style-guide';
 
@@ -17,18 +30,3 @@ export interface NavItem {
   path: string;
   tone: Tone;
 }
-
-export const PRIMARY_NAV_ITEMS: NavItem[] = [
-  { id: 'home', code: '01', label: 'Core', path: '/', tone: 'starlight' },
-  { id: 'code', code: '02', label: 'Code', path: '/code', tone: 'aurora' },
-  { id: 'compass', code: '03', label: 'Compass', path: '/compass', tone: 'aurora' },
-  { id: 'cosmos', code: '04', label: 'Cosmos', path: '/cosmos', tone: 'nebula' },
-  {
-    id: 'constellations',
-    code: '05',
-    label: 'Constellations',
-    path: '/constellations',
-    tone: 'celestial',
-  },
-  { id: 'contact', code: '06', label: 'Comms', path: '/contact', tone: 'nebula' },
-];

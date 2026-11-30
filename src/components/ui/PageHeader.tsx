@@ -1,5 +1,23 @@
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Semantic page header primitive rendering an eyebrow badge, H1 title,
+ *               optional subtitle, and action slot.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
+
 import type { ReactNode } from 'react';
-import { Badge, type BadgeVariant } from './Badge';
+
+import type { BadgeVariant } from '../../types';
+
+import { Badge } from './Badge';
+
 import styles from './PageHeader.module.css';
 
 export interface PageHeaderProps {

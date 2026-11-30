@@ -1,9 +1,22 @@
-import type { ButtonHTMLAttributes, ReactNode } from 'react';
-import type { Tone } from './Badge';
-import styles from './Button.module.css';
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Accessible button primitive decoupling structural variant
+ *               (primary, secondary, ghost) from thematic jewel tone.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
 
-export type ButtonVariant = 'primary' | 'secondary' | 'ghost';
-export type ButtonSize = 'sm' | 'md';
+import type { ButtonHTMLAttributes, ReactNode } from 'react';
+
+import type { ButtonSize, ButtonVariant, Tone } from '../../types';
+
+import styles from './Button.module.css';
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: ButtonVariant;

@@ -1,7 +1,29 @@
-// src/pages/Contact.tsx
-import { useState, type ChangeEvent, type FormEvent } from 'react';
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Subspace Comms page featuring an accessible, real-time validated
+ *               contact form paired with live signal readiness diagnostics and
+ *               direct links.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
+
+import { useState, type ChangeEvent, type SubmitEvent } from 'react';
+
+import type { PageHeadersMap } from '../types';
+
 import { Badge, Button, Card, PageHeader } from '../components/ui';
+import pageHeadersData from '../data/pageHeaders.json';
+
 import styles from './Contact.module.css';
+
+const pageHeaders = pageHeadersData as PageHeadersMap;
+const header = pageHeaders.contact;
 
 interface ContactFormValues {
   name: string;
@@ -73,7 +95,7 @@ export default function Contact() {
     setTouched((prev) => ({ ...prev, [field]: true }));
   };
 
-  const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
+  const handleSubmit = (event: SubmitEvent<HTMLFormElement>) => {
     event.preventDefault();
 
     // Mark all fields touched so any remaining validation errors display
@@ -102,10 +124,10 @@ export default function Contact() {
   return (
     <div className={styles.page}>
       <PageHeader
-        eyebrow="06 // COMMS UPLINK"
-        eyebrowVariant="nebula"
-        title="Subspace Comms Console"
-        subtitle="Open a direct channel to discuss frontend engineering, graduate research, or dark-sky astronomy."
+        eyebrow={header.eyebrow}
+        eyebrowVariant={header.eyebrowVariant}
+        title={header.title}
+        subtitle={header.subtitle}
       />
 
       <div className={styles.grid}>

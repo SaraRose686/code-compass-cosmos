@@ -1,7 +1,27 @@
-// src/components/layout/Header.tsx
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Semantic <header> and responsive <nav> component featuring a
+ *               keyboard skip-link, Escape-key drawer dismissal, and active
+ *               sector indicators.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
+
 import { useEffect, useState } from 'react';
-import { PRIMARY_NAV_ITEMS, type RouteId } from '../../types/navigation';
+
+import type { NavItem, RouteId } from '../../types';
+
+import navigationData from '../../data/navigation.json';
+
 import styles from './Header.module.css';
+
+const navItems = navigationData as NavItem[];
 
 export interface HeaderProps {
   activeRoute: RouteId;
@@ -70,7 +90,7 @@ export function Header({ activeRoute, onNavigate }: HeaderProps) {
             className={`${styles.navDrawer} ${navOpen ? styles.navDrawerOpen : ''}`}
           >
             <ul className={styles.navList}>
-              {PRIMARY_NAV_ITEMS.map((item) => {
+              {navItems.map((item) => {
                 const isActive = activeRoute === item.id;
                 return (
                   <li key={item.id} className={styles.navItem}>

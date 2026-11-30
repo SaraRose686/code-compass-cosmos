@@ -1,6 +1,26 @@
-// src/components/layout/Footer.tsx
-import { PRIMARY_NAV_ITEMS, type RouteId } from '../../types/navigation';
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Semantic <footer> telemetry strip displaying course attribution,
+ *               live active-sector status, external links, and the Style Guide
+ *               sandbox trigger.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
+
+import type { NavItem } from '../../types';
+
+import navigationData from '../../data/navigation.json';
+import { type RouteId } from '../../types';
+
 import styles from './Footer.module.css';
+
+const navItems = navigationData as NavItem[];
 
 export interface FooterProps {
   activeRoute: RouteId;
@@ -8,7 +28,7 @@ export interface FooterProps {
 }
 
 export function Footer({ activeRoute, onNavigate }: FooterProps) {
-  const current = PRIMARY_NAV_ITEMS.find((item) => item.id === activeRoute);
+  const current = navItems.find((item) => item.id === activeRoute);
 
   return (
     <footer className={styles.footer}>

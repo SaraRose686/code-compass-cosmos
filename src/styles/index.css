@@ -1,3 +1,18 @@
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Global CSS reset, semantic HTML5 element defaults, focus-visible 
+ *               accessibility rings, screen-reader utility classes, and 
+ *               prefers-reduced-motion overrides.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
+
 *,
 *::before,
 *::after {

@@ -1,8 +1,22 @@
-import type { ReactNode } from 'react';
-import type { Tone } from './Badge';
-import styles from './Card.module.css';
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Glassmorphic container card supporting thematic edge glows,
+ *               vertical drift offsets, and desynchronized zero-G floating motion.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
 
-export type CardDrift = 'none' | 'up' | 'down';
+import type { ReactNode } from 'react';
+
+import type { CardDrift, Tone } from '../../types';
+
+import styles from './Card.module.css';
 
 export interface CardProps {
   as?: 'article' | 'section' | 'div';

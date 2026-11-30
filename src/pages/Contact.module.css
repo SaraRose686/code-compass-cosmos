@@ -1,4 +1,17 @@
-/* src/pages/Contact.module.css */
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Subspace Comms page featuring an accessible, real-time validated 
+ *               contact form paired with live signal readiness diagnostics and 
+ *               direct links.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
 
 .page {
   display: flex;

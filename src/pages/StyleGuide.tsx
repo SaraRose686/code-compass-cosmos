@@ -1,6 +1,23 @@
-// src/pages/StyleGuide.tsx
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Internal design system sandbox showcasing color tokens,
+ *               typography pairings, button/badge variants, and accessible input
+ *               states.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
+
 import { useState } from 'react';
-import { Badge, Button, Card, PageHeader, type Tone } from '../components/ui';
+
+import { Badge, Button, Card, PageHeader } from '../components/ui';
+import { type Tone } from '../types';
+
 import styles from './StyleGuide.module.css';
 
 interface SwatchItem {

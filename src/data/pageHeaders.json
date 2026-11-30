@@ -1,0 +1,38 @@
+{
+  "code": {
+    "eyebrow": "02 // CODE TRAJECTORY",
+    "eyebrowVariant": "aurora",
+    "title": "Code Journey",
+    "subtitle": "Tracing twenty years of frontend engineering from 2006 table layouts to modern TypeScript and CSS Grid."
+  },
+  "compass": {
+    "eyebrow": "03 // DARK-SKY COMPASS",
+    "eyebrowVariant": "aurora",
+    "title": "Dark-Sky Compass",
+    "subtitle": "Calculate Haversine distance and true bearing from your coordinates to certified International Dark Sky Parks."
+  },
+  "cosmos": {
+    "eyebrow": "04 // COSMOS VAULT",
+    "eyebrowVariant": "nebula",
+    "title": "Cosmos Vault",
+    "subtitle": "Query NASA’s Astronomy Picture of the Day archive and bookmark favorite deep-space observations."
+  },
+  "constellations": {
+    "eyebrow": "05 // CONSTELLATION MAP",
+    "eyebrowVariant": "celestial",
+    "title": "Constellation Map",
+    "subtitle": "Explore seasonal star patterns, star-line geometry, and celestial lore on an accessible SVG star chart."
+  },
+  "contact": {
+    "eyebrow": "06 // COMMS UPLINK",
+    "eyebrowVariant": "nebula",
+    "title": "Subspace Comms Console",
+    "subtitle": "Open a direct channel to discuss frontend engineering, graduate research, or dark-sky astronomy."
+  },
+  "style-guide": {
+    "eyebrow": "DESIGN SYSTEM // TOKENS",
+    "eyebrowVariant": "starlight",
+    "title": "UI Primitives & Style Guide",
+    "subtitle": "Reference sandbox for atmospheric dark-space color tokens, typography scales, and accessible components."
+  }
+}

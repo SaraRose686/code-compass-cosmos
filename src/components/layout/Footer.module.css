@@ -1,4 +1,17 @@
-/* src/components/layout/Footer.module.css */
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Semantic <footer> telemetry strip displaying course attribution, 
+ *               live active-sector status, external links, and the Style Guide 
+ *               sandbox trigger.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
 
 .footer {
   margin-top: auto;

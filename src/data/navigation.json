@@ -1,0 +1,14 @@
+[
+  { "id": "home", "code": "01", "label": "Core", "path": "/", "tone": "starlight" },
+  { "id": "code", "code": "02", "label": "Code", "path": "/code", "tone": "aurora" },
+  { "id": "compass", "code": "03", "label": "Compass", "path": "/compass", "tone": "aurora" },
+  { "id": "cosmos", "code": "04", "label": "Cosmos", "path": "/cosmos", "tone": "nebula" },
+  {
+    "id": "constellations",
+    "code": "05",
+    "label": "Constellations",
+    "path": "/constellations",
+    "tone": "celestial"
+  },
+  { "id": "contact", "code": "06", "label": "Comms", "path": "/contact", "tone": "nebula" }
+]
