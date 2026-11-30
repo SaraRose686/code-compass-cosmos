@@ -1,0 +1,52 @@
+import type { ReactNode } from 'react';
+import type { Tone } from './Badge';
+import styles from './Card.module.css';
+
+export type CardDrift = 'none' | 'up' | 'down';
+
+export interface CardProps {
+  as?: 'article' | 'section' | 'div';
+  tone?: Tone | 'none';
+  drift?: CardDrift;
+  floating?: boolean;
+  floatPhase?: 0 | 1 | 2;
+  interactive?: boolean;
+  className?: string;
+  children: ReactNode;
+}
+
+const TONE_CLASS_MAP: Record<Tone, string> = {
+  aurora: styles.toneAurora,
+  nebula: styles.toneNebula,
+  celestial: styles.toneCelestial,
+  starlight: styles.toneStarlight,
+};
+
+const DRIFT_CLASS_MAP: Record<Exclude<CardDrift, 'none'>, string> = {
+  up: styles.driftUp,
+  down: styles.driftDown,
+};
+
+export function Card({
+  as: Component = 'article',
+  tone = 'none',
+  drift = 'none',
+  floating = false,
+  floatPhase = 0,
+  interactive = false,
+  className = '',
+  children,
+}: CardProps) {
+  const toneClass = tone !== 'none' ? TONE_CLASS_MAP[tone] : '';
+  const driftClass = drift !== 'none' ? DRIFT_CLASS_MAP[drift] : '';
+  const floatClass = floating ? `${styles.floating} ${styles[`phase${floatPhase}`]}` : '';
+  const interactiveClass = interactive ? styles.interactive : '';
+
+  return (
+    <Component
+      className={`${styles.card} ${toneClass} ${driftClass} ${floatClass} ${interactiveClass} ${className}`.trim()}
+    >
+      {children}
+    </Component>
+  );
+}

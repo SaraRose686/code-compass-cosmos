@@ -1,0 +1,138 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  font-family: var(--font-sans);
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.sm {
+  font-size: var(--text-xs);
+  padding: 0.45rem 0.85rem;
+}
+
+.md {
+  font-size: var(--text-sm);
+  padding: 0.65rem 1.3rem;
+}
+
+/* Primary */
+.primary.aurora {
+  background-color: var(--accent-aurora);
+  color: var(--text-on-accent);
+  font-weight: 700;
+  box-shadow: 0 0 18px rgba(20, 184, 166, 0.28);
+}
+.primary.aurora:hover:not(:disabled) {
+  background-color: var(--accent-aurora-hover);
+  box-shadow: 0 0 24px rgba(20, 184, 166, 0.42);
+}
+
+.primary.nebula {
+  background-color: var(--accent-nebula);
+  color: var(--text-on-accent);
+  font-weight: 700;
+  box-shadow: 0 0 18px rgba(166, 126, 224, 0.3);
+}
+.primary.nebula:hover:not(:disabled) {
+  background-color: var(--accent-nebula-hover);
+  box-shadow: 0 0 24px rgba(166, 126, 224, 0.45);
+}
+
+.primary.celestial {
+  background-color: var(--accent-celestial);
+  color: var(--text-on-accent);
+  font-weight: 700;
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.28);
+}
+.primary.celestial:hover:not(:disabled) {
+  background-color: var(--accent-celestial-hover);
+  box-shadow: 0 0 24px rgba(56, 189, 248, 0.42);
+}
+
+.primary.starlight {
+  background-color: var(--accent-starlight);
+  color: var(--text-on-accent);
+  font-weight: 700;
+  box-shadow: 0 0 18px rgba(255, 243, 176, 0.24);
+}
+.primary.starlight:hover:not(:disabled) {
+  background-color: #fef9c3;
+  box-shadow: 0 0 24px rgba(255, 243, 176, 0.38);
+}
+
+/* Secondary */
+.secondary.aurora {
+  background-color: var(--accent-aurora-tint);
+  color: var(--accent-aurora);
+  border-color: rgba(20, 184, 166, 0.5);
+}
+.secondary.aurora:hover:not(:disabled) {
+  background-color: rgba(20, 184, 166, 0.26);
+  border-color: var(--accent-aurora);
+}
+
+.secondary.nebula {
+  background-color: var(--accent-nebula-tint);
+  color: var(--accent-nebula);
+  border-color: rgba(190, 158, 242, 0.5);
+}
+.secondary.nebula:hover:not(:disabled) {
+  background-color: rgba(190, 158, 242, 0.22);
+  border-color: var(--accent-nebula);
+}
+
+.secondary.celestial {
+  background-color: var(--accent-celestial-tint);
+  color: var(--accent-celestial);
+  border-color: rgba(56, 189, 248, 0.5);
+}
+.secondary.celestial:hover:not(:disabled) {
+  background-color: rgba(56, 189, 248, 0.26);
+  border-color: var(--accent-celestial);
+}
+
+.secondary.starlight {
+  background-color: var(--accent-starlight-tint);
+  color: var(--accent-starlight);
+  border-color: rgba(255, 243, 176, 0.45);
+}
+.secondary.starlight:hover:not(:disabled) {
+  background-color: rgba(255, 243, 176, 0.24);
+  border-color: var(--accent-starlight);
+}
+
+/* Ghost */
+.ghost {
+  background-color: transparent;
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+.ghost:hover:not(:disabled) {
+  background-color: var(--bg-surface-hover);
+  border-color: var(--text-secondary);
+}
+
+.button:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}

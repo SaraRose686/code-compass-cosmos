@@ -1,0 +1,129 @@
+.card {
+  position: relative;
+  background-color: var(--bg-surface-glass);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-card);
+  transition:
+    background-color var(--transition-smooth),
+    border-color var(--transition-smooth),
+    box-shadow var(--transition-smooth),
+    transform var(--transition-smooth);
+}
+
+.card::before,
+.card::after {
+  content: '';
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+  border-color: rgba(180, 192, 220, 0.35);
+  border-style: solid;
+  transition: border-color var(--transition-smooth);
+}
+
+.card::before {
+  top: 10px;
+  left: 10px;
+  border-width: 1.5px 0 0 1.5px;
+  border-top-left-radius: 4px;
+}
+
+.card::after {
+  bottom: 10px;
+  right: 10px;
+  border-width: 0 1.5px 1.5px 0;
+  border-bottom-right-radius: 4px;
+}
+
+.toneAurora {
+  box-shadow: var(--shadow-card), var(--glow-aurora);
+}
+.toneAurora::before,
+.toneAurora::after {
+  border-color: rgba(20, 184, 166, 0.45);
+}
+
+.toneNebula {
+  box-shadow: var(--shadow-card), var(--glow-nebula);
+}
+.toneNebula::before,
+.toneNebula::after {
+  border-color: rgba(166, 126, 224, 0.45);
+}
+
+.toneCelestial {
+  box-shadow: var(--shadow-card), var(--glow-celestial);
+}
+.toneCelestial::before,
+.toneCelestial::after {
+  border-color: rgba(56, 189, 248, 0.45);
+}
+
+.toneStarlight {
+  box-shadow: var(--shadow-card), var(--glow-starlight);
+}
+.toneStarlight::before,
+.toneStarlight::after {
+  border-color: rgba(255, 243, 176, 0.45);
+}
+
+.interactive:hover {
+  background-color: rgba(37, 41, 80, 0.82);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+@media (min-width: 900px) {
+  .driftUp {
+    margin-top: -0.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .driftDown {
+    margin-top: 1.25rem;
+    margin-bottom: -1.25rem;
+  }
+}
+
+.floating {
+  animation: zeroGFloat 6.8s ease-in-out infinite alternate;
+}
+
+.phase0 {
+  animation-duration: 6.4s;
+  animation-delay: 0s;
+}
+
+.phase1 {
+  animation-duration: 7.6s;
+  animation-delay: -2.4s;
+}
+
+.phase2 {
+  animation-duration: 7.1s;
+  animation-delay: -4.7s;
+}
+
+.floating:hover,
+.floating:focus-within {
+  animation-play-state: paused;
+}
+
+@keyframes zeroGFloat {
+  0% {
+    transform: translateY(-4px);
+  }
+  100% {
+    transform: translateY(5px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .floating {
+    animation: none;
+  }
+}

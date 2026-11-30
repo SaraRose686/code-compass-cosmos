@@ -1,0 +1,86 @@
+:root {
+  /* === Core Background Surfaces === */
+  --bg-void: #090a14;
+  --bg-surface: #1a1d3a;
+  --bg-surface-glass: rgba(26, 29, 58, 0.72);
+  --bg-surface-hover: #252950;
+  --bg-overlay: rgba(9, 10, 20, 0.88);
+
+  /* === Borders & Elevation === */
+  --border-subtle: #363d6e;
+  --border-strong: #4e5899;
+  --shadow-card: 0 20px 42px rgba(3, 4, 10, 0.65);
+
+  /* === Typography Colors (WCAG AA/AAA Compliant) === */
+  --text-primary: #f6f4e8;
+  --text-secondary: #b4c0dc;
+  --text-muted: #828fb3;
+  --text-on-accent: #090a14;
+
+  /* === Thematic Accents === */
+
+  --accent-nebula: #be9ef2;
+  --accent-nebula-hover: #d1baff;
+  --accent-nebula-tint: rgba(190, 158, 242, 0.12);
+  --glow-nebula: 0 0 26px rgba(190, 158, 242, 0.3);
+
+  --accent-aurora: #14b8a6;
+  --accent-aurora-hover: #2dd4bf;
+  --accent-aurora-tint: rgba(20, 184, 166, 0.15);
+  --glow-aurora: 0 0 26px rgba(20, 184, 166, 0.28);
+
+  --accent-celestial: #38bdf8;
+  --accent-celestial-hover: #7dd3fc;
+  --accent-celestial-tint: rgba(56, 189, 248, 0.15);
+  --glow-celestial: 0 0 26px rgba(56, 189, 248, 0.28);
+
+  --accent-starlight: #fff3b0;
+  --accent-starlight-tint: rgba(255, 243, 176, 0.14);
+  --glow-starlight: 0 0 26px rgba(255, 243, 176, 0.24);
+
+  /* === Semantic Feedback === */
+  --status-success: #14b8a6;
+  --status-error: #f87171;
+  --status-error-bg: rgba(248, 113, 113, 0.14);
+
+  /* === Font Families === */
+  --font-display: 'Exo 2', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* === Fluid Typography Scale === */
+  --text-xs: 0.75rem; /* 12px */
+  --text-sm: 0.875rem; /* 14px */
+  --text-base: 1rem; /* 16px */
+  --text-lg: 1.125rem; /* 18px */
+  --text-xl: clamp(1.25rem, 1.5vw, 1.5rem); /* 20–24px */
+  --text-2xl: clamp(1.5rem, 2.5vw, 2rem); /* 24–32px */
+  --text-3xl: clamp(2rem, 4vw, 3rem); /* 32–48px */
+
+  /* === Spacing & Layout Tokens === */
+  --space-1: 0.25rem; /* 4px */
+  --space-2: 0.5rem; /* 8px */
+  --space-3: 0.75rem; /* 12px */
+  --space-4: 1rem; /* 16px */
+  --space-6: 1.5rem; /* 24px */
+  --space-8: 2rem; /* 32px */
+  --space-12: 3rem; /* 48px */
+  --space-16: 4rem; /* 64px */
+  --container-max: 1120px;
+
+  /* === Accessibility, Radii & Motion === */
+  --focus-ring: 2px solid var(--accent-starlight);
+  --focus-offset: 3px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --transition-fast: 150ms ease;
+  --transition-smooth: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* === 13-Column Prime Orbital Grid & AppShell === */
+  --stage-max: 1400px;
+  --grid-cols-desktop: repeat(13, minmax(0, 1fr));
+  --grid-gap-desktop: clamp(1rem, 2vw, 1.75rem);
+  --grid-gap-mobile: 1.25rem;
+  --header-height: 4.25rem;
+}

@@ -1,0 +1,194 @@
+/* src/components/layout/Header.module.css */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: linear-gradient(180deg, rgba(9, 10, 20, 0.92) 0%, rgba(9, 10, 20, 0.72) 100%);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.skipLink {
+  position: absolute;
+  left: -9999px;
+  top: var(--space-2);
+  z-index: 60;
+  padding: var(--space-2) var(--space-4);
+  background-color: var(--accent-starlight);
+  color: var(--text-on-accent);
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+
+.skipLink:focus {
+  left: var(--space-4);
+}
+
+.bar {
+  max-width: var(--stage-max);
+  margin: 0 auto;
+  min-height: var(--header-height);
+  padding: var(--space-3) var(--space-6);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  background: none;
+  border: none;
+  padding: var(--space-1) 0;
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  text-align: left;
+}
+
+.brandDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--accent-aurora);
+  box-shadow: 0 0 12px var(--accent-aurora);
+  flex-shrink: 0;
+}
+
+.brandSep {
+  color: var(--text-muted);
+}
+
+.navCluster {
+  position: relative;
+}
+
+.menuToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.5rem 0.9rem;
+  background-color: var(--bg-surface-glass);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.menuToggle:hover {
+  background-color: var(--bg-surface-hover);
+  border-color: var(--accent-starlight);
+}
+
+.toggleCode {
+  color: var(--accent-starlight);
+}
+
+/* Floating overlay drawer so opening nav never pushes <main> down */
+.navDrawer {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: calc(100% + var(--space-3));
+  width: min(320px, 88vw);
+  padding: var(--space-3);
+  background-color: rgba(15, 18, 38, 0.96);
+  backdrop-filter: blur(16px);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}
+
+.navDrawerOpen {
+  display: block;
+}
+
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.navLink {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0.6rem 0.85rem;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.navLink:hover {
+  background-color: var(--bg-surface-hover);
+  color: var(--text-primary);
+}
+
+.navLinkActive {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+  font-weight: 600;
+}
+
+.navCode {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--accent-starlight);
+}
+
+/* On wide desktop screens, allow inline pill strip instead of collapsed dropdown */
+@media (min-width: 1060px) {
+  .menuToggle {
+    display: none;
+  }
+
+  .navDrawer {
+    display: block;
+    position: static;
+    width: auto;
+    padding: 0;
+    background: transparent;
+    backdrop-filter: none;
+    border: none;
+    box-shadow: none;
+  }
+
+  .navList {
+    flex-direction: row;
+    align-items: center;
+    gap: var(--space-2);
+  }
+
+  .navLink {
+    width: auto;
+    padding: 0.45rem 0.75rem;
+  }
+}
