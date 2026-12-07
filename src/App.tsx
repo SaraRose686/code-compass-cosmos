@@ -2,8 +2,8 @@
  * Course:       CS 601 - Front-End Web Development
  * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
  * Author:       Sara Orion
- * Description:  Root application component managing active view state inside
- *               AppShell (prior to react-router-dom integration).
+ * Description:  Root application component configuring client-side routes via
+ *               react-router-dom inside the persistent AppShell layout.
  *
  * AI Disclosure & Attribution:
  * Architectural direction, visual design tokens, wireframe layouts, and content
@@ -12,59 +12,67 @@
  * assistance from Google Gemini.
  */
 
-import { useState } from 'react';
-
-import type { RouteId } from './types/navigation';
+import { useEffect } from 'react';
+import { Route, Routes, useLocation } from 'react-router-dom';
 
 import { AppShell } from './components/layout/AppShell';
-import { Card, PageHeader } from './components/ui';
+import { Button, Card, PageHeader } from './components/ui';
+import CodeJourney from './pages/CodeJourney';
+import CompassLog from './pages/CompassLog';
+import ConstellationMap from './pages/ConstellationMap';
 import Contact from './pages/Contact';
+import CosmosVault from './pages/CosmosVault';
 import Home from './pages/Home';
 import StyleGuide from './pages/StyleGuide';
 
-function ComingSoonPage({ title, sector }: { title: string; sector: string }) {
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+}
+
+function NotFoundPage() {
   return (
-    <section aria-labelledby="placeholder-heading">
+    <section aria-labelledby="not-found-heading">
       <PageHeader
-        eyebrow={`SEC // ${sector}`}
-        title={title}
-        subtitle="Module shell online. Ready for page layout and data wiring."
+        eyebrow="ERR // 404"
+        eyebrowVariant="starlight"
+        title="Sector Coordinates Uncharted"
+        subtitle="The requested trajectory does not match any active module in this system."
       />
-      <Card tone="celestial">
-        <p style={{ margin: 0 }}>
-          This sector is docked inside the shared <code>AppShell</code>. Once built, it will mount
-          here and connect via <code>react-router-dom</code>.
+      <Card tone="nebula">
+        <p style={{ marginBottom: '1rem' }}>
+          Return to the Core Launchpad to reorient your navigation telemetry.
         </p>
+        <Button to="/" variant="primary" tone="aurora">
+          Return to Core →
+        </Button>
       </Card>
     </section>
   );
 }
 
 export default function App() {
-  const [activeRoute, setActiveRoute] = useState<RouteId>('style-guide');
-
-  const renderPage = () => {
-    switch (activeRoute) {
-      case 'home':
-        return <Home onNavigate={setActiveRoute} />;
-      case 'code':
-        return <ComingSoonPage title="The Code Journey" sector="02-CODE" />;
-      case 'cosmos':
-        return <ComingSoonPage title="Cosmos Vault (NASA APOD)" sector="03-COSMOS" />;
-      case 'constellations':
-        return <ComingSoonPage title="Interactive Star Map" sector="04-STARS" />;
-      case 'compass':
-        return <ComingSoonPage title="Dark-Sky Compass Finder" sector="05-COMPASS" />;
-      case 'contact':
-        return <Contact />;
-      case 'style-guide':
-        return <StyleGuide />;
-    }
-  };
-
   return (
-    <AppShell activeRoute={activeRoute} onNavigate={setActiveRoute}>
-      {renderPage()}
-    </AppShell>
+    <>
+      <ScrollToTop />
+
+      <AppShell>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/code" element={<CodeJourney />} />
+          <Route path="/compass" element={<CompassLog />} />
+          <Route path="/cosmos" element={<CosmosVault />} />
+          <Route path="/constellations" element={<ConstellationMap />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/style-guide" element={<StyleGuide />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Routes>
+      </AppShell>
+    </>
   );
 }

@@ -13,7 +13,7 @@
  */
 
 import type { RouteId } from './navigation';
-import type { BadgeVariant, CardDrift, Tone } from './ui';
+import type { BadgeVariant, CardDrift, FloatPhase, Tone } from './ui';
 
 export interface TelemetryMetric {
   label: string;
@@ -28,6 +28,7 @@ export interface HeroContent {
   telemetry: TelemetryMetric[];
   primaryCta: { label: string; target: RouteId };
   secondaryCta: { label: string; target: RouteId };
+  floatPhase: FloatPhase;
 }
 
 export interface SectorNode {
@@ -39,7 +40,7 @@ export interface SectorNode {
   cta: string;
   tone: Tone;
   drift: CardDrift;
-  floatPhase: 0 | 1 | 2;
+  floatPhase: FloatPhase;
 }
 
 export interface PageHeaderContent {

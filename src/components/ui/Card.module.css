@@ -115,11 +115,18 @@
 .phase1 {
   animation-duration: 7.6s;
   animation-delay: -2.4s;
+  animation-direction: alternate-reverse;
 }
 
 .phase2 {
   animation-duration: 7.1s;
   animation-delay: -4.7s;
+}
+
+.phase3 {
+  animation-duration: 6.9s;
+  animation-delay: -5.3s;
+  animation-direction: alternate-reverse;
 }
 
 .floating:hover,
@@ -129,10 +136,10 @@
 
 @keyframes zeroGFloat {
   0% {
-    transform: translateY(-4px);
+    transform: translateY(-6px);
   }
   100% {
-    transform: translateY(5px);
+    transform: translateY(8px);
   }
 }
 

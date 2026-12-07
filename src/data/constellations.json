@@ -1,0 +1,211 @@
+{
+  "filters": [
+    { "id": "all", "label": "All Seasons", "code": "ALL" },
+    { "id": "winter", "label": "Winter Sky", "code": "WIN" },
+    { "id": "spring", "label": "Spring Sky", "code": "SPR" },
+    { "id": "summer", "label": "Summer Sky", "code": "SUM" },
+    { "id": "autumn", "label": "Autumn Sky", "code": "AUT" }
+  ],
+  "constellations": [
+    {
+      "id": "orion",
+      "iauCode": "IAU // ORI",
+      "name": "Orion",
+      "latinMeaning": "The Hunter",
+      "season": "winter",
+      "seasonLabel": "Winter • Peak January",
+      "brightestStar": "Rigel (β Orionis)",
+      "spectralType": "Blue Supergiant",
+      "deepSkyObjects": ["M42 Orion Nebula", "Horsehead Nebula", "M78"],
+      "navigationTip": "Follow Orion's three-star belt southeast to locate Sirius, the brightest star in Earth's night sky, or northwest to Aldebaran and the Pleiades.",
+      "summary": "Dominating winter evenings across both hemispheres, Orion anchors the celestial equator with contrasting red supergiant Betelgeuse and blue-white Rigel.",
+      "stars": [
+        {
+          "id": "betelgeuse",
+          "name": "Betelgeuse",
+          "x": 112,
+          "y": 212,
+          "radius": 4.0,
+          "isAlpha": true
+        },
+        { "id": "bellatrix", "name": "Bellatrix", "x": 168, "y": 218, "radius": 3.0 },
+        { "id": "alnitak", "name": "Alnitak", "x": 128, "y": 266, "radius": 2.7 },
+        { "id": "alnilam", "name": "Alnilam", "x": 141, "y": 261, "radius": 2.9 },
+        { "id": "mintaka", "name": "Mintaka", "x": 154, "y": 256, "radius": 2.6 },
+        { "id": "saiph", "name": "Saiph", "x": 116, "y": 318, "radius": 2.8 },
+        { "id": "rigel", "name": "Rigel", "x": 172, "y": 314, "radius": 4.1, "isAlpha": true }
+      ],
+      "lines": [
+        ["betelgeuse", "bellatrix"],
+        ["betelgeuse", "alnitak"],
+        ["bellatrix", "mintaka"],
+        ["alnitak", "alnilam"],
+        ["alnilam", "mintaka"],
+        ["alnitak", "saiph"],
+        ["mintaka", "rigel"],
+        ["saiph", "rigel"]
+      ],
+      "labelPosition": { "x": 142, "y": 195 },
+      "tone": "celestial",
+      "drift": "up",
+      "floatPhase": 0
+    },
+    {
+      "id": "ursa-major",
+      "iauCode": "IAU // UMA",
+      "name": "Ursa Major",
+      "latinMeaning": "The Great Bear",
+      "season": "spring",
+      "seasonLabel": "Spring • Circumpolar",
+      "brightestStar": "Alioth (ε Ursae Majoris)",
+      "spectralType": "A-Type Chemically Peculiar",
+      "deepSkyObjects": ["M81 Bode's Galaxy", "M82 Cigar Galaxy", "M101 Pinwheel"],
+      "navigationTip": "Draw a line through the two outer bowl stars of the Big Dipper (Merak to Dubhe) and extend it five times to land directly on Polaris.",
+      "summary": "Home to the iconic Big Dipper asterism, Ursa Major wheels around the north celestial pole year-round and climbs highest during crisp spring nights.",
+      "stars": [
+        { "id": "dubhe", "name": "Dubhe", "x": 274, "y": 72, "radius": 3.5, "isAlpha": true },
+        { "id": "merak", "name": "Merak", "x": 272, "y": 112, "radius": 3.0 },
+        { "id": "phecda", "name": "Phecda", "x": 322, "y": 118, "radius": 2.9 },
+        { "id": "megrez", "name": "Megrez", "x": 328, "y": 82, "radius": 2.4 },
+        { "id": "alioth", "name": "Alioth", "x": 366, "y": 74, "radius": 3.5, "isAlpha": true },
+        { "id": "mizar", "name": "Mizar & Alcor", "x": 402, "y": 64, "radius": 3.1 },
+        { "id": "alkaid", "name": "Alkaid", "x": 442, "y": 78, "radius": 3.3 }
+      ],
+      "lines": [
+        ["dubhe", "merak"],
+        ["merak", "phecda"],
+        ["phecda", "megrez"],
+        ["megrez", "dubhe"],
+        ["megrez", "alioth"],
+        ["alioth", "mizar"],
+        ["mizar", "alkaid"]
+      ],
+      "labelPosition": { "x": 356, "y": 48 },
+      "tone": "aurora",
+      "drift": "down",
+      "floatPhase": 1
+    },
+    {
+      "id": "cassiopeia",
+      "iauCode": "IAU // CAS",
+      "name": "Cassiopeia",
+      "latinMeaning": "The Seated Queen",
+      "season": "autumn",
+      "seasonLabel": "Autumn • Circumpolar",
+      "brightestStar": "Schedar (α Cassiopeiae)",
+      "spectralType": "Orange Giant",
+      "deepSkyObjects": ["Heart & Soul Nebulae", "Owl Cluster (NGC 457)", "M52"],
+      "navigationTip": "Positioned directly across Polaris from the Big Dipper, Cassiopeia's bright 'W' points toward the Andromeda Galaxy (M31) on autumn evenings.",
+      "summary": "Embedded inside a rich band of the northern Milky Way, Cassiopeia's unmistakable five-star zigzag is packed with open star clusters.",
+      "stars": [
+        { "id": "caph", "name": "Caph", "x": 76, "y": 78, "radius": 3.0 },
+        { "id": "schedar", "name": "Schedar", "x": 106, "y": 112, "radius": 3.4, "isAlpha": true },
+        { "id": "gamma-cas", "name": "Navi", "x": 136, "y": 92, "radius": 3.1 },
+        { "id": "ruchbah", "name": "Ruchbah", "x": 168, "y": 122, "radius": 2.9 },
+        { "id": "segin", "name": "Segin", "x": 196, "y": 86, "radius": 2.6 }
+      ],
+      "lines": [
+        ["caph", "schedar"],
+        ["schedar", "gamma-cas"],
+        ["gamma-cas", "ruchbah"],
+        ["ruchbah", "segin"]
+      ],
+      "labelPosition": { "x": 136, "y": 62 },
+      "tone": "starlight",
+      "drift": "none",
+      "floatPhase": 2
+    },
+    {
+      "id": "cygnus",
+      "iauCode": "IAU // CYG",
+      "name": "Cygnus",
+      "latinMeaning": "The Swan",
+      "season": "summer",
+      "seasonLabel": "Summer • Peak August",
+      "brightestStar": "Deneb (α Cygni)",
+      "spectralType": "Blue-White Supergiant",
+      "deepSkyObjects": ["North America Nebula", "Veil Nebula", "Albireo Double Star"],
+      "navigationTip": "Deneb forms the northern vertex of the Summer Triangle alongside Vega and Altair, gliding southward straight down the Cygnus Rift.",
+      "summary": "Soaring along the densest star clouds of the summer Milky Way, Cygnus frames the Northern Cross and hosts the gold-and-sapphire binary Albireo.",
+      "stars": [
+        { "id": "deneb", "name": "Deneb", "x": 456, "y": 152, "radius": 3.9, "isAlpha": true },
+        { "id": "sadr", "name": "Sadr", "x": 438, "y": 196, "radius": 3.1 },
+        { "id": "gienah", "name": "Gienah", "x": 394, "y": 176, "radius": 2.8 },
+        { "id": "fawaris", "name": "Fawaris", "x": 484, "y": 214, "radius": 2.8 },
+        { "id": "albireo", "name": "Albireo", "x": 404, "y": 256, "radius": 3.0 }
+      ],
+      "lines": [
+        ["deneb", "sadr"],
+        ["sadr", "albireo"],
+        ["gienah", "sadr"],
+        ["sadr", "fawaris"]
+      ],
+      "labelPosition": { "x": 462, "y": 134 },
+      "tone": "nebula",
+      "drift": "up",
+      "floatPhase": 3
+    },
+    {
+      "id": "lyra",
+      "iauCode": "IAU // LYR",
+      "name": "Lyra",
+      "latinMeaning": "The Harp",
+      "season": "summer",
+      "seasonLabel": "Summer • Zenith",
+      "brightestStar": "Vega (α Lyrae)",
+      "spectralType": "Blue-White Main Sequence",
+      "deepSkyObjects": ["M57 Ring Nebula", "Epsilon Lyrae Double-Double", "M56"],
+      "navigationTip": "Vega is the fifth-brightest star in the entire sky and served as Earth's northern pole star around 12,000 BCE due to axial precession.",
+      "summary": "Compact yet unmistakable, Lyra pairs brilliant zero-magnitude Vega with a delicate parallelogram of stars cradling the famous Ring Nebula.",
+      "stars": [
+        { "id": "vega", "name": "Vega", "x": 318, "y": 182, "radius": 4.2, "isAlpha": true },
+        { "id": "epsilon-lyr", "name": "Epsilon Lyrae", "x": 344, "y": 176, "radius": 2.3 },
+        { "id": "zeta-lyr", "name": "Zeta Lyrae", "x": 334, "y": 202, "radius": 2.4 },
+        { "id": "sheliak", "name": "Sheliak", "x": 324, "y": 234, "radius": 2.7 },
+        { "id": "sulafat", "name": "Sulafat", "x": 348, "y": 236, "radius": 2.8 }
+      ],
+      "lines": [
+        ["vega", "epsilon-lyr"],
+        ["vega", "zeta-lyr"],
+        ["epsilon-lyr", "zeta-lyr"],
+        ["zeta-lyr", "sheliak"],
+        ["sheliak", "sulafat"],
+        ["sulafat", "zeta-lyr"]
+      ],
+      "labelPosition": { "x": 322, "y": 164 },
+      "tone": "aurora",
+      "drift": "down",
+      "floatPhase": 0
+    },
+    {
+      "id": "scorpius",
+      "iauCode": "IAU // SCO",
+      "name": "Scorpius",
+      "latinMeaning": "The Scorpion",
+      "season": "summer",
+      "seasonLabel": "Summer • Southern Horizon",
+      "brightestStar": "Antares (α Scorpii)",
+      "spectralType": "Red Supergiant",
+      "deepSkyObjects": ["M4 Globular Cluster", "M6 Butterfly Cluster", "M7 Ptolemy Cluster"],
+      "navigationTip": "Look low due south on July evenings: Scorpius's curved stinger points directly toward the luminous central bulge of the Milky Way in Sagittarius.",
+      "summary": "Anchored by the fiery red supergiant Antares ('Rival of Mars'), Scorpius traces a sweeping J-shaped hook across the southern summer horizon.",
+      "stars": [
+        { "id": "graffias", "name": "Graffias", "x": 456, "y": 292, "radius": 2.8 },
+        { "id": "dschubba", "name": "Dschubba", "x": 448, "y": 310, "radius": 2.9 },
+        { "id": "antares", "name": "Antares", "x": 476, "y": 324, "radius": 4.0, "isAlpha": true },
+        { "id": "sargas", "name": "Sargas", "x": 496, "y": 368, "radius": 3.0 },
+        { "id": "shaula", "name": "Shaula", "x": 532, "y": 364, "radius": 3.3 }
+      ],
+      "lines": [
+        ["graffias", "dschubba"],
+        ["dschubba", "antares"],
+        ["antares", "sargas"],
+        ["sargas", "shaula"]
+      ],
+      "labelPosition": { "x": 494, "y": 286 },
+      "tone": "starlight",
+      "drift": "up",
+      "floatPhase": 1
+    }
+  ]
+}

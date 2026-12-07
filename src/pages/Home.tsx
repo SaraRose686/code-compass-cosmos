@@ -12,19 +12,22 @@
  * assistance from Google Gemini.
  */
 
-import type { HeroContent, RouteId, SectorNode } from '../types';
+import type { HeroContent, NavItem, RouteId, SectorNode } from '../types';
 
 import { Badge, Button, Card } from '../components/ui';
 import homeData from '../data/home.json';
+import navigationData from '../data/navigation.json';
 
 import styles from './Home.module.css';
 
-export interface HomeProps {
-  onNavigate: (route: RouteId) => void;
-}
-
 const hero = homeData.hero as HeroContent;
 const sectorNodes = homeData.sectors as SectorNode[];
+const navItems = navigationData as NavItem[];
+
+const ROUTE_PATHS = Object.fromEntries(navItems.map((item) => [item.id, item.path])) as Record<
+  RouteId,
+  string
+>;
 
 const SLOT_CLASS_MAP: Record<SectorNode['id'], string> = {
   code: styles.nodeCode,
@@ -34,12 +37,18 @@ const SLOT_CLASS_MAP: Record<SectorNode['id'], string> = {
   contact: styles.nodeComms,
 };
 
-export default function Home({ onNavigate }: HomeProps) {
+export default function Home() {
   return (
     <div className={styles.stage}>
       {/* Primary Off-Center Focal Bio Pod */}
       <section className={styles.heroSlot} aria-labelledby="core-hero-title">
-        <Card as="div" tone="starlight" className={styles.heroCard}>
+        <Card
+          as="div"
+          tone="starlight"
+          className={styles.heroCard}
+          floating
+          floatPhase={hero.floatPhase}
+        >
           <div className={styles.heroTop}>
             <div className={styles.avatarFrame} aria-hidden="true">
               <svg
@@ -105,18 +114,10 @@ export default function Home({ onNavigate }: HomeProps) {
           </dl>
 
           <div className={styles.heroActions}>
-            <Button
-              variant="primary"
-              tone="aurora"
-              onClick={() => onNavigate(hero.primaryCta.target)}
-            >
+            <Button to={ROUTE_PATHS[hero.primaryCta.target]} variant="primary" tone="aurora">
               {hero.primaryCta.label} →
             </Button>
-            <Button
-              variant="secondary"
-              tone="celestial"
-              onClick={() => onNavigate(hero.secondaryCta.target)}
-            >
+            <Button to={ROUTE_PATHS[hero.secondaryCta.target]} variant="secondary" tone="celestial">
               {hero.secondaryCta.label}
             </Button>
           </div>
@@ -151,12 +152,7 @@ export default function Home({ onNavigate }: HomeProps) {
             <p className={styles.nodeDesc}>{node.description}</p>
 
             <div className={styles.nodeFooter}>
-              <Button
-                variant="secondary"
-                tone={node.tone}
-                size="sm"
-                onClick={() => onNavigate(node.id)}
-              >
+              <Button to={ROUTE_PATHS[node.id]} variant="secondary" tone={node.tone} size="sm">
                 {node.cta} →
               </Button>
             </div>

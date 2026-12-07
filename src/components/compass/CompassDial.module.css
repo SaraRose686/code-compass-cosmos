@@ -1,0 +1,170 @@
+.dialCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.bortleTag {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--accent-aurora-hover);
+  letter-spacing: 0.06em;
+}
+
+.targetTitle {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+
+.targetRegion {
+  margin: -0.5rem 0 0;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.svgStage {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-2) 0;
+}
+
+.compassSvg {
+  width: 100%;
+  max-width: 245px;
+  height: auto;
+  overflow: visible;
+}
+
+.outerRing {
+  fill: rgba(9, 10, 20, 0.78);
+  stroke: var(--border-strong);
+  stroke-width: 1.5;
+}
+
+.innerRing {
+  fill: none;
+  stroke: rgba(125, 211, 252, 0.25);
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+}
+
+.crosshairRing {
+  fill: none;
+  stroke: rgba(125, 211, 252, 0.16);
+  stroke-width: 1;
+}
+
+.axisLine {
+  stroke: rgba(148, 163, 184, 0.16);
+  stroke-width: 1;
+}
+
+.tickMajor {
+  stroke: var(--accent-starlight);
+  stroke-width: 2;
+}
+
+.tickMinor {
+  stroke: rgba(148, 163, 184, 0.45);
+  stroke-width: 1;
+}
+
+.cardinalNorth {
+  fill: var(--accent-aurora-hover);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cardinalLabel {
+  fill: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.needleGroup {
+  transform-origin: 120px 120px;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .needleGroup {
+    transition: none;
+  }
+}
+
+.needleNorth {
+  fill: var(--accent-aurora);
+  filter: drop-shadow(0 0 6px rgba(45, 212, 191, 0.65));
+}
+
+.needleSouth {
+  fill: rgba(148, 163, 184, 0.45);
+}
+
+.hubOuter {
+  fill: var(--bg-surface);
+  stroke: var(--accent-starlight);
+  stroke-width: 2;
+}
+
+.hubInner {
+  fill: var(--accent-aurora-hover);
+}
+
+.metricsGrid {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2);
+}
+
+@media (max-width: 480px) {
+  .metricsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.metricBox {
+  padding: var(--space-3);
+  background-color: rgba(9, 10, 20, 0.62);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.metricLabel {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  letter-spacing: 0.05em;
+}
+
+.metricValue {
+  margin: 0.25rem 0 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.metricValueSmall {
+  margin: 0.25rem 0 0;
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.metricSub {
+  margin: 0.2rem 0 0;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}

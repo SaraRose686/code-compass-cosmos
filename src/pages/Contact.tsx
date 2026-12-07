@@ -333,7 +333,7 @@ export default function Contact() {
           <Card tone="celestial" drift="down" floating floatPhase={2}>
             <div className={styles.podHeader}>
               <Badge variant="celestial">DIRECT CHANNELS</Badge>
-              <span className={styles.podMeta}>38.59° N</span>
+              <span className={styles.podMeta}>38&deg;32&prime;N // 121&deg;14&prime;W</span>
             </div>
 
             <h2 id="direct-links-heading" className={styles.sideTitle}>

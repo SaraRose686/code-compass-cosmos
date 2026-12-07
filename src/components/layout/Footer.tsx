@@ -13,23 +13,19 @@
  * assistance from Google Gemini.
  */
 
+import { Link, useLocation } from 'react-router-dom';
+
 import type { NavItem } from '../../types';
 
 import navigationData from '../../data/navigation.json';
-import { type RouteId } from '../../types';
 
 import styles from './Footer.module.css';
 
 const navItems = navigationData as NavItem[];
 
-export interface FooterProps {
-  activeRoute: RouteId;
-  onNavigate: (route: RouteId) => void;
-}
-
-export function Footer({ activeRoute, onNavigate }: FooterProps) {
-  const current = navItems.find((item) => item.id === activeRoute);
-
+export function Footer() {
+  const { pathname } = useLocation();
+  const current = navItems.find((item) => item.path === pathname);
   return (
     <footer className={styles.footer}>
       <div className={styles.inner}>
@@ -59,14 +55,9 @@ export function Footer({ activeRoute, onNavigate }: FooterProps) {
           <span aria-hidden="true" className={styles.sep}>
             /
           </span>
-          <button
-            type="button"
-            className={styles.devLink}
-            onClick={() => onNavigate('style-guide')}
-            title="Open Design System Sandbox"
-          >
+          <Link to="/style-guide" className={styles.devLink} title="Open Design System Sandbox">
             Tokens
-          </button>
+          </Link>
         </div>
       </div>
     </footer>

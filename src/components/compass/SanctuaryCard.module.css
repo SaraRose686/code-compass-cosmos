@@ -1,0 +1,81 @@
+.sanctuaryCard {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.lockedCard {
+  box-shadow: 0 0 28px rgba(45, 212, 191, 0.16);
+}
+
+.headerRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.vectorBadge {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--accent-starlight);
+  letter-spacing: 0.05em;
+}
+
+.metaLine {
+  margin: 0;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-xl);
+}
+
+.summary {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.highlightsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.fieldNote {
+  margin: 0;
+  padding: var(--space-3);
+  background-color: rgba(9, 10, 20, 0.58);
+  border-left: 2px solid var(--accent-celestial);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-xs);
+  color: var(--text-primary);
+}
+
+.footerRow {
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.coordsText {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}

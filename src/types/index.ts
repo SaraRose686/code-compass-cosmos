@@ -12,7 +12,11 @@
  * assistance from Google Gemini.
  */
 
+export type * from './codeJourney';
+export type * from './compass';
+export type * from './constellations';
 export type * from './contact';
+export type * from './cosmos';
 export type * from './navigation';
 export type * from './portfolio';
 export type * from './ui';

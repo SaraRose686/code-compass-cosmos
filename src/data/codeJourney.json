@@ -1,0 +1,253 @@
+{
+  "filters": [
+    { "id": "all", "label": "All Milestones", "code": "ALL" },
+    { "id": "undergrad", "label": "Undergrad", "code": "01-EDU" },
+    { "id": "public-service", "label": "Public Service", "code": "02-CIV" },
+    { "id": "grad-school", "label": "Grad School", "code": "03-MET" }
+  ],
+  "comparison": {
+    "then": {
+      "id": "then",
+      "eyebrow": "BASELINE // 2006",
+      "year": "2006",
+      "title": "2006 // THEN",
+      "summary": "Foundational object-oriented coursework and early enterprise state systems built around server-rendered templates and manual release workflows.",
+      "tone": "celestial",
+      "drift": "up",
+      "points": [
+        {
+          "dimension": "Languages & UI",
+          "detail": "C++ CLI formatting, Java Swing panels, JSPs & custom Apache Struts MVC"
+        },
+        {
+          "dimension": "Services & Data",
+          "detail": "Relational SQL (Oracle RDBMS), SOAP XML web services & mainframe batch loads"
+        },
+        {
+          "dimension": "Build & Deploy",
+          "detail": "Manual server merges & running/monitoring JAR build and deployment scripts"
+        },
+        {
+          "dimension": "Practice & Role",
+          "detail": "Waterfall & V-Shaped lifecycles, progressing from engineer into team management"
+        }
+      ]
+    },
+    "now": {
+      "id": "now",
+      "eyebrow": "CURRENT // 2026",
+      "year": "2026",
+      "title": "2026 // NOW",
+      "summary": "Component-driven TypeScript interfaces, concurrent Java 21 backends, and multi-team technical leadership across modern and legacy stacks.",
+      "tone": "aurora",
+      "drift": "down",
+      "points": [
+        {
+          "dimension": "Languages & UI",
+          "detail": "React, TypeScript, semantic HTML5, CSS Grid/Modules & Java 21"
+        },
+        {
+          "dimension": "Services & Data",
+          "detail": "Spring Boot RESTful APIs, JSON contracts, XML data schemas & Flyway migrations"
+        },
+        {
+          "dimension": "Build & Deploy",
+          "detail": "Git branching workflows, JUnit test suites, Docker Compose & automated CI/CD"
+        },
+        {
+          "dimension": "Practice & Role",
+          "detail": "Agile/Scrum technical leadership directing multi-stack engineering teams"
+        }
+      ]
+    }
+  },
+  "milestones": [
+    {
+      "id": "freecell-cli",
+      "sectorCode": "EDU // 01",
+      "era": "undergrad",
+      "eraLabel": "Undergrad",
+      "period": "2006",
+      "organization": "Pacific Union College",
+      "roleOrContext": "Object-Oriented C++ Coursework",
+      "title": "CLI FreeCell Card Engine",
+      "summary": "Object-oriented command-line implementation of FreeCell featuring randomized deck shuffling, cascade and free-cell state tracking, and strict legal-move validation.",
+      "architectureNotes": [
+        "Modeled cards, decks, tableau cascades, and free cells as encapsulated C++ classes separating game state from rule enforcement.",
+        "Implemented randomized shuffling routines so every deal generated a distinct solvable board state.",
+        "Engineered aligned ASCII print templates to render an eight-column tableau cleanly within a fixed-width terminal."
+      ],
+      "stack": ["C++", "OOP", "CLI Formatting", "State Validation"],
+      "tone": "celestial",
+      "drift": "up",
+      "floatPhase": 0,
+      "gridSpan": "standard"
+    },
+    {
+      "id": "rainbow-sorter",
+      "sectorCode": "EDU // 02",
+      "era": "undergrad",
+      "eraLabel": "Undergrad",
+      "period": "2006",
+      "organization": "Pacific Union College",
+      "roleOrContext": "Data Structures & Algorithms",
+      "title": "Rainbow Spectrum Algorithm Visualizer",
+      "summary": "Term-long sorting visualizer rendering shuffled RGB color arrays across 10 to 100,000 elements in both linear bar and radial circle views.",
+      "architectureNotes": [
+        "Implemented Bubble, Insertion, Merge, Quick, and multiple Heap sort variations across dataset sizes ranging from 10 up to 100,000 RGB elements.",
+        "Built dual Java Swing visualization modes displaying elements as both vertical spectrum bars and a radial color wheel.",
+        "Added Start, Stop, and Reset controls paired with live telemetry counters tracking swap counts, memory footprint, and elapsed runtime."
+      ],
+      "stack": ["Java", "Java Swing", "Sorting Algorithms", "RGB Graphics"],
+      "tone": "celestial",
+      "drift": "down",
+      "floatPhase": 1,
+      "gridSpan": "wide"
+    },
+    {
+      "id": "julia-fractals",
+      "sectorCode": "EDU // 03",
+      "era": "undergrad",
+      "eraLabel": "Undergrad",
+      "period": "2007",
+      "organization": "Pacific Union College",
+      "roleOrContext": "B.S. Mathematics Senior Capstone",
+      "title": "Multi-Julia Set Fractal Generator",
+      "summary": "Mathematical graphics application computing complex-plane Multi-Julia fractals from user-defined z, n, and c parameters mapped onto an RGB escape-time spectrum.",
+      "architectureNotes": [
+        "Evaluated iterative complex-number recurrence equations across a pixel grid, translating escape-time thresholds into continuous RGB color gradients.",
+        "Allowed interactive parameter input for initial z, exponent n, and complex constant c to generate static high-detail fractal renders.",
+        "Researched complex dynamics independently and delivered an hour-long capstone presentation connecting fractal geometry to computational rendering."
+      ],
+      "stack": ["Java", "Java Swing", "Complex Dynamics", "Mathematical Modeling"],
+      "tone": "celestial",
+      "drift": "none",
+      "floatPhase": 2,
+      "gridSpan": "standard"
+    },
+    {
+      "id": "civ-welfare-kiosks",
+      "sectorCode": "CIV // 04",
+      "era": "public-service",
+      "eraLabel": "Public Service",
+      "period": "2009 — 2018",
+      "organization": "Accenture • CA SAWS C-IV",
+      "roleOrContext": "Software Engineer → Engineering Manager",
+      "title": "C-IV Welfare System & Lobby Kiosks",
+      "summary": "Full-stack Java/JSP/jQuery engineering across 39 California counties—highlighted by building a JavaFX touchscreen kiosk application with SOAP web services for 50+ welfare offices.",
+      "architectureNotes": [
+        "Designed and built the JavaFX desktop client alongside half of the SOAP web services connecting self-service lobby kiosks to the core C-IV web application.",
+        "Participated in dev-environment build and release operations, merging code onto dev servers and running/monitoring JAR build and deployment scripts.",
+        "As Engineering Manager, led a functional impact audit across 30,000+ database encoded values in CATGRY and CODE_DETL lookup tables (100+ categories mapping code/decode pairs driving UI dropdown dependencies) ahead of a two-system migration."
+      ],
+      "stack": ["Java", "JavaFX", "SOAP Web Services", "JSP / Apache Struts", "Oracle SQL"],
+      "tone": "aurora",
+      "drift": "up",
+      "floatPhase": 3,
+      "gridSpan": "wide"
+    },
+    {
+      "id": "return-to-code-pivot",
+      "sectorCode": "CIV // 05",
+      "era": "public-service",
+      "eraLabel": "Public Service",
+      "period": "2019 — 2023",
+      "organization": "VSP Vision & CA Dept. of Justice",
+      "roleOrContext": "Software Engineer & Lead Developer",
+      "title": "Return-to-Code Pivot & Civic API Modernization",
+      "summary": "After five years focused on management and systems analysis, intentionally returned to hands-on development—building Spring Boot REST APIs at VSP Vision and leading ADA accessibility and audit reporting on California DOJ's background-check system.",
+      "architectureNotes": [
+        "Tested a modern Spring Boot API and built an automated JUnit functional testing toolkit from the ground up, supporting nightly IBM mainframe-to-database batch integrations and client contract REST APIs at VSP.",
+        "Served as Lead Developer on California DOJ's Applicant Agency Justice Connection (AAJC), delivering administrative audit reporting and remediating application-wide ADA accessibility defects.",
+        "Gained production experience maintaining high-traffic eCommerce storefronts and REST/MuleSoft service integrations."
+      ],
+      "stack": ["Spring Boot", "REST APIs", "JUnit", "ADA Compliance", "SQL"],
+      "tone": "aurora",
+      "drift": "down",
+      "floatPhase": 0,
+      "gridSpan": "standard"
+    },
+    {
+      "id": "xdome-legislative",
+      "sectorCode": "CIV // 06",
+      "era": "public-service",
+      "eraLabel": "Public Service",
+      "period": "2023 — Present",
+      "organization": "CO Legislative Council Staff",
+      "roleOrContext": "Senior App Developer → App Development Manager",
+      "title": "XDOME Statutes Platform & Multi-Stack Leadership",
+      "summary": "Stepped into a six-year, three-restart initiative during its final two years—closing critical architectural gaps to launch XDOME in October 2025, followed by promotion to Application Development Manager.",
+      "architectureNotes": [
+        "Audited existing codebases and asked targeted domain questions to resolve long-standing functional defects, turning years of frustrated user testing into accurate statute outputs.",
+        "Engineered data conversion from flat SGML files into structured hierarchical tree nodes and finalized the legislative merge engine reconciling bill additions, amendments, repeals, and relocations into official Colorado Revised Statutes XML schemas.",
+        "Promoted in April 2025 to Application Development Manager overseeing two engineering teams across modern Spring/React/Thymeleaf applications and 20-year-old Domino/Notes systems."
+      ],
+      "stack": ["Spring Boot", "React", "XML / SGML Trees", "Thymeleaf", "Engineering Management"],
+      "tone": "aurora",
+      "drift": "up",
+      "floatPhase": 1,
+      "gridSpan": "wide"
+    },
+    {
+      "id": "stash-manager",
+      "sectorCode": "MET // 07",
+      "era": "grad-school",
+      "eraLabel": "Grad School",
+      "period": "2026 • BU MET CS 622",
+      "organization": "Boston University",
+      "roleOrContext": "Advanced Programming Techniques",
+      "title": "STASH: Supply Tracking & Studio Handicraft Project Manager",
+      "summary": "Multi-threaded JavaFX desktop application backed by SQLite that audits craft studio project backlogs against material inventories without blocking the user interface.",
+      "architectureNotes": [
+        "Replaced blocking UI calculations with a bounded CompletableFuture worker thread pool and immutable inventory snapshots to prevent race conditions.",
+        "Marshaled background audit reports back onto the JavaFX Application Thread via Platform.runLater() for single-flash table updates.",
+        "Persisted studio inventories and project allocations in a relational SQLite database verified by comprehensive JUnit suites."
+      ],
+      "stack": ["Java 21", "JavaFX", "CompletableFuture", "SQLite", "JUnit"],
+      "tone": "nebula",
+      "drift": "none",
+      "floatPhase": 2,
+      "gridSpan": "standard"
+    },
+    {
+      "id": "bluejay-pos",
+      "sectorCode": "MET // 08",
+      "era": "grad-school",
+      "eraLabel": "Grad School",
+      "period": "2026 • BU MET CS 673",
+      "organization": "Boston University",
+      "roleOrContext": "Software Engineering • Team & Security Leader",
+      "title": "BlueJay POS: Web Point-of-Sale System",
+      "summary": "Served as Team and Security Leader delivering a containerized grocery and retail point-of-sale web platform with checkout, inventory tracking, and sales analytics.",
+      "architectureNotes": [
+        "Implemented stateless JWT authentication with server-side token revocation blacklisting and role-based access control across ADMIN, MANAGER, and CASHIER roles.",
+        "Coordinated full-stack delivery across Spring Boot 4 REST endpoints, Angular 21 route guards, MySQL 8.4 Flyway migrations, and Docker Compose."
+      ],
+      "stack": ["Spring Boot 4", "Angular 21", "JWT / RBAC", "MySQL", "Docker"],
+      "tone": "nebula",
+      "drift": "down",
+      "floatPhase": 3,
+      "gridSpan": "compact"
+    },
+    {
+      "id": "code-compass-cosmos",
+      "sectorCode": "MET // 09",
+      "era": "grad-school",
+      "eraLabel": "Grad School",
+      "period": "2026 • BU MET CS 601",
+      "organization": "Boston University",
+      "roleOrContext": "Front-End Web Development Term Project",
+      "title": "Code, Compass & Cosmos Portfolio",
+      "summary": "This interactive portfolio—an orbital, WCAG-accessible frontend engineered from scratch with TypeScript, pure CSS Modules on a 13-column prime grid, live NASA APOD telemetry, SVG star charts, and HTML5 Geolocation.",
+      "architectureNotes": [
+        "Built without CSS frameworks to showcase semantic HTML5 landmarks, keyboard-first navigation, and responsive 13-column asymmetric CSS Grid layouts.",
+        "Integrates browser localStorage, HTML5 Geolocation Haversine math, interactive SVG constellations, and NASA's APOD REST API."
+      ],
+      "stack": ["React", "TypeScript", "CSS Modules", "HTML5 APIs", "WCAG AA"],
+      "tone": "nebula",
+      "drift": "up",
+      "floatPhase": 0,
+      "gridSpan": "wide"
+    }
+  ]
+}

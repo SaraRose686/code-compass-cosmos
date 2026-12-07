@@ -1,0 +1,359 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+/* === 1. Top Console Grid (Controls + Live SVG Compass Dial) === */
+.consoleGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--grid-gap-mobile);
+}
+
+@media (min-width: 960px) {
+  .consoleGrid {
+    display: grid;
+    grid-template-columns: var(--grid-cols-desktop);
+    column-gap: var(--grid-gap-desktop);
+    align-items: start;
+  }
+
+  .controlsSlot {
+    grid-column: 1 / 8;
+  }
+
+  .dialSlot {
+    grid-column: 8 / 14;
+    margin-top: var(--space-4);
+  }
+}
+
+.controlsCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.cardTopRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.monoTag {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+}
+
+.controlsTitle {
+  margin: 0;
+  font-size: var(--text-2xl);
+}
+
+.controlsDesc {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.gpsActionRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.statusBanner {
+  margin: 0;
+  padding: var(--space-3);
+  background-color: rgba(9, 10, 20, 0.72);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-aurora);
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-primary);
+}
+
+.presetBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.fieldGroupLabel {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.presetRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.presetPill {
+  padding: 0.4rem 0.85rem;
+  background-color: rgba(9, 10, 20, 0.65);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.presetPill:hover {
+  background-color: var(--bg-surface-hover);
+  color: var(--text-primary);
+  border-color: var(--accent-celestial);
+}
+
+.presetPill:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.presetPillActive {
+  background-color: var(--accent-celestial-tint);
+  color: var(--accent-celestial);
+  border-color: var(--accent-celestial);
+  font-weight: 600;
+}
+
+.manualForm {
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.coordInputs {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+@media (max-width: 520px) {
+  .coordInputs {
+    grid-template-columns: 1fr;
+  }
+}
+
+.inputField {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.inputLabel {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+}
+
+.textInput {
+  width: 100%;
+  padding: 0.55rem 0.75rem;
+  background-color: rgba(9, 10, 20, 0.82);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+}
+
+.textInput:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+  border-color: var(--accent-celestial);
+}
+
+/* === 2. HUD Filter Pod === */
+.directorySection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.hudRow {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 960px) {
+  .hudRow {
+    grid-template-columns: var(--grid-cols-desktop);
+    column-gap: var(--grid-gap-desktop);
+  }
+
+  .hudPod {
+    grid-column: 1 / 11;
+  }
+}
+
+.hudPod {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.hudTop {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.hudTitle {
+  margin: var(--space-3) 0 0;
+  font-size: var(--text-xl);
+}
+
+.telemetryCount {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--accent-aurora-hover);
+  letter-spacing: 0.06em;
+}
+
+.filterGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.filterPill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.5rem 0.9rem;
+  background-color: rgba(9, 10, 20, 0.72);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.filterPill:hover {
+  background-color: var(--bg-surface-hover);
+  color: var(--text-primary);
+  border-color: var(--accent-starlight);
+}
+
+.filterPill:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.filterPillActive {
+  background-color: var(--accent-starlight-tint);
+  color: var(--accent-starlight);
+  border-color: var(--accent-starlight);
+  font-weight: 600;
+}
+
+.filterCode {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  opacity: 0.85;
+}
+
+.filterCount {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.filterPillActive .filterCount {
+  color: var(--accent-starlight);
+}
+
+/* === 3. Zero-G Staggered Sanctuary Grid === */
+.sanctuaryGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--grid-gap-mobile);
+}
+
+@media (min-width: 540px) and (max-width: 959px) {
+  .sanctuarySlot:nth-child(odd) {
+    width: 90%;
+    align-self: flex-start;
+  }
+
+  .sanctuarySlot:nth-child(even) {
+    width: 90%;
+    align-self: flex-end;
+  }
+}
+
+@media (min-width: 960px) {
+  .sanctuaryGrid {
+    display: grid;
+    grid-template-columns: var(--grid-cols-desktop);
+    column-gap: var(--grid-gap-desktop);
+    row-gap: clamp(2.25rem, 4vw, 3.75rem);
+    align-items: start;
+  }
+
+  .slotA {
+    grid-column: 2 / 7;
+  }
+
+  .slotB {
+    grid-column: 8 / 14;
+    margin-top: var(--space-8);
+  }
+
+  .slotC {
+    grid-column: 4 / 11;
+  }
+
+  .slotD {
+    grid-column: 1 / 6;
+    margin-top: var(--space-6);
+  }
+
+  .slotE {
+    grid-column: 7 / 13;
+  }
+
+  .slotF {
+    grid-column: 5 / 11;
+    margin-top: var(--space-8);
+  }
+
+  .slotG {
+    grid-column: 2 / 7;
+  }
+
+  .slotH {
+    grid-column: 8 / 13;
+    margin-top: var(--space-6);
+  }
+}

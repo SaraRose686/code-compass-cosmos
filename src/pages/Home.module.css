@@ -45,6 +45,7 @@
 }
 
 .avatarGraphic {
+  display: block;
   border-radius: 50%;
 }
 

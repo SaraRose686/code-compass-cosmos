@@ -10,7 +10,8 @@
       { "label": "ACTIVE SECTORS", "value": "05 Modules Online" }
     ],
     "primaryCta": { "label": "Start at Code Journey", "target": "code" },
-    "secondaryCta": { "label": "Open Dark-Sky Compass", "target": "compass" }
+    "secondaryCta": { "label": "Open Dark-Sky Compass", "target": "compass" },
+    "floatPhase": 3
   },
   "sectors": [
     {
@@ -31,7 +32,7 @@
       "tagline": "Geolocation & Bortle Finder",
       "description": "Calculate real-time Haversine distance and bearing from your coordinates to certified International Dark Sky Parks around the globe.",
       "cta": "Find Dark Skies",
-      "tone": "aurora",
+      "tone": "celestial",
       "drift": "down",
       "floatPhase": 1
     },
@@ -50,12 +51,12 @@
       "id": "constellations",
       "sector": "05 // CONSTELLATIONS",
       "title": "Constellation Map",
-      "tagline": "Interactive SVG Star Chart",
+      "tagline": "Interactive Star Chart",
       "description": "Navigate major northern and seasonal constellations on a keyboard-accessible HTML5 SVG star field with star-line illumination and astronomical lore.",
       "cta": "Chart Stars",
-      "tone": "celestial",
+      "tone": "aurora",
       "drift": "up",
-      "floatPhase": 1
+      "floatPhase": 3
     },
     {
       "id": "contact",
@@ -66,7 +67,7 @@
       "cta": "Open Channel",
       "tone": "starlight",
       "drift": "down",
-      "floatPhase": 2
+      "floatPhase": 1
     }
   ]
 }

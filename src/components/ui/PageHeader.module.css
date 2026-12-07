@@ -58,7 +58,7 @@
   margin: 0;
   font-size: var(--text-base);
   color: var(--text-secondary);
-  max-width: 62ch;
+  max-width: 78ch;
 }
 
 .actions {

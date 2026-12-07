@@ -1,0 +1,79 @@
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Internal layout and typography styles for the 2006 vs. 2026
+ *               architectural comparison cards.
+ */
+
+.eraCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.eraCardNow {
+  background-color: rgba(18, 22, 46, 0.92);
+}
+
+@media (min-width: 960px) {
+  .eraCardThen {
+    padding-bottom: var(--space-10);
+  }
+}
+
+.podHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.podMeta {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  letter-spacing: 0.06em;
+}
+
+.eraTitle {
+  margin: 0;
+  font-size: var(--text-2xl);
+}
+
+.eraSummary {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+}
+
+.eraPoints {
+  margin: var(--space-2) 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.eraPointRow {
+  padding: var(--space-3);
+  background-color: rgba(9, 10, 20, 0.58);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.eraDimension {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--accent-starlight);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.eraDetail {
+  margin: 0.2rem 0 0;
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+}

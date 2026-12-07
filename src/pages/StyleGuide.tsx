@@ -119,7 +119,7 @@ export default function StyleGuide() {
         </div>
 
         <div className={styles.specimenLayout}>
-          <Card tone="nebula">
+          <Card tone="nebula" floating={floatEnabled}>
             <div className={styles.typeStack}>
               <Badge variant="nebula">Exo 2 • 600 • 0.01em</Badge>
               <h3 className={styles.displaySample}>
@@ -236,7 +236,7 @@ export default function StyleGuide() {
         </div>
 
         <div className={styles.asymmetricGrid}>
-          <Card tone="starlight" floating={floatEnabled} floatPhase={1}>
+          <Card tone="starlight" floating={floatEnabled} floatPhase={3}>
             <div className={styles.cardHeader}>
               <Badge variant="starlight">Featured Observation</Badge>
               <span className={styles.cardCoord}>1.35fr Primary Column</span>

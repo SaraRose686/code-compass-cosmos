@@ -14,8 +14,9 @@
  */
 
 import { useEffect, useState } from 'react';
+import { Link, NavLink } from 'react-router-dom';
 
-import type { NavItem, RouteId } from '../../types';
+import type { NavItem } from '../../types';
 
 import navigationData from '../../data/navigation.json';
 
@@ -23,12 +24,7 @@ import styles from './Header.module.css';
 
 const navItems = navigationData as NavItem[];
 
-export interface HeaderProps {
-  activeRoute: RouteId;
-  onNavigate: (route: RouteId) => void;
-}
-
-export function Header({ activeRoute, onNavigate }: HeaderProps) {
+export function Header() {
   const [navOpen, setNavOpen] = useState(false);
 
   // Close the overlay drawer when pressing Escape
@@ -45,10 +41,7 @@ export function Header({ activeRoute, onNavigate }: HeaderProps) {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [navOpen]);
 
-  const handleSelect = (route: RouteId) => {
-    onNavigate(route);
-    setNavOpen(false);
-  };
+  const closeDrawer = () => setNavOpen(false);
 
   return (
     <header className={styles.header}>
@@ -57,10 +50,10 @@ export function Header({ activeRoute, onNavigate }: HeaderProps) {
       </a>
 
       <div className={styles.bar}>
-        <button
-          type="button"
+        <Link
+          to="/"
           className={styles.brand}
-          onClick={() => handleSelect('home')}
+          onClick={closeDrawer}
           aria-label="code-compass-cosmos — Return to Launchpad"
         >
           <span className={styles.brandDot} aria-hidden="true" />
@@ -68,7 +61,7 @@ export function Header({ activeRoute, onNavigate }: HeaderProps) {
             CODE<span className={styles.brandSep}> // </span>COMPASS
             <span className={styles.brandSep}> // </span>COSMOS
           </span>
-        </button>
+        </Link>
 
         <div className={styles.navCluster}>
           <button
@@ -91,19 +84,20 @@ export function Header({ activeRoute, onNavigate }: HeaderProps) {
           >
             <ul className={styles.navList}>
               {navItems.map((item) => {
-                const isActive = activeRoute === item.id;
                 return (
                   <li key={item.id} className={styles.navItem}>
-                    <button
-                      type="button"
-                      className={`${styles.navLink} ${isActive ? styles.navLinkActive : ''}`}
+                    <NavLink
+                      to={item.path}
+                      end={item.path === '/'}
                       data-tone={item.tone}
-                      aria-current={isActive ? 'page' : undefined}
-                      onClick={() => handleSelect(item.id)}
+                      onClick={closeDrawer}
+                      className={({ isActive }) =>
+                        `${styles.navLink} ${isActive ? styles.navLinkActive : ''}`.trim()
+                      }
                     >
                       <span className={styles.navCode}>{item.code}</span>
                       <span>{item.label}</span>
-                    </button>
+                    </NavLink>
                   </li>
                 );
               })}

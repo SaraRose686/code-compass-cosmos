@@ -58,6 +58,7 @@
   border: none;
   padding: var(--space-1) 0;
   color: var(--text-primary);
+  text-decoration: none;
   font-family: var(--font-display);
   font-size: var(--text-sm);
   font-weight: 700;
@@ -148,6 +149,7 @@
   border: 1px solid transparent;
   border-radius: var(--radius-md);
   color: var(--text-secondary);
+  text-decoration: none;
   font-family: var(--font-sans);
   font-size: var(--text-sm);
   font-weight: 500;

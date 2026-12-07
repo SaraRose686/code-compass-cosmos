@@ -1,0 +1,254 @@
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Page-level 13-column prime grid placement, diagonal comparison
+ *               offsets, and HUD era filter controls for CodeJourney.
+ */
+
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-bottom: var(--space-6);
+}
+
+.sectionTitle {
+  margin: 0;
+  font-size: var(--text-xl);
+  color: var(--text-primary);
+}
+
+.sectorTag {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+/* === 1. Overlapping Diagonal "Then vs. Now" Grid === */
+.comparisonGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--grid-gap-mobile);
+}
+
+@media (min-width: 540px) and (max-width: 959px) {
+  .thenSlot {
+    width: 88%;
+    align-self: flex-start;
+  }
+
+  .nowSlot {
+    width: 88%;
+    align-self: flex-end;
+  }
+}
+
+@media (min-width: 960px) {
+  .comparisonGrid {
+    display: grid;
+    grid-template-columns: var(--grid-cols-desktop);
+    column-gap: var(--grid-gap-desktop);
+    align-items: start;
+  }
+
+  .thenSlot {
+    grid-column: 1 / 9;
+    grid-row: 1;
+    z-index: 1;
+  }
+
+  .nowSlot {
+    grid-column: 7 / 13;
+    grid-row: 1;
+    margin-top: clamp(14rem, 22vw, 19rem);
+    z-index: 2;
+  }
+}
+
+/* === 2. HUD Filter Pod === */
+.streamSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.hudRow {
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 960px) {
+  .hudRow {
+    grid-template-columns: var(--grid-cols-desktop);
+    column-gap: var(--grid-gap-desktop);
+  }
+
+  .hudPod {
+    grid-column: 1 / 11;
+  }
+}
+
+.hudPod {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.hudTop {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.hudTitle {
+  margin: var(--space-3) 0 0;
+  font-size: var(--text-xl);
+}
+
+.telemetryCount {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--accent-aurora-hover);
+  letter-spacing: 0.06em;
+}
+
+.filterGroup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.filterPill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.5rem 0.9rem;
+  background-color: rgba(9, 10, 20, 0.72);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.filterPill:hover {
+  background-color: var(--bg-surface-hover);
+  color: var(--text-primary);
+  border-color: var(--accent-starlight);
+}
+
+.filterPill:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}
+
+.filterPillActive {
+  background-color: var(--accent-starlight-tint);
+  color: var(--accent-starlight);
+  border-color: var(--accent-starlight);
+  font-weight: 600;
+}
+
+.filterCode {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  opacity: 0.85;
+}
+
+.filterCount {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.filterPillActive .filterCount {
+  color: var(--accent-starlight);
+}
+
+/* === 3. Zero-G Staggered Trajectory Grid === */
+.trajectoryGrid {
+  display: flex;
+  flex-direction: column;
+  gap: var(--grid-gap-mobile);
+}
+
+@media (min-width: 540px) and (max-width: 959px) {
+  .milestoneSlot:nth-child(odd) {
+    width: 90%;
+    align-self: flex-start;
+  }
+
+  .milestoneSlot:nth-child(even) {
+    width: 90%;
+    align-self: flex-end;
+  }
+}
+
+@media (min-width: 960px) {
+  .trajectoryGrid {
+    display: grid;
+    grid-template-columns: var(--grid-cols-desktop);
+    column-gap: var(--grid-gap-desktop);
+    row-gap: clamp(2.25rem, 4vw, 3.75rem);
+    align-items: start;
+  }
+
+  .slotA {
+    grid-column: 2 / 7;
+  }
+
+  .slotB {
+    grid-column: 8 / 14;
+    margin-top: var(--space-8);
+  }
+
+  .slotC {
+    grid-column: 4 / 11;
+  }
+
+  .slotD {
+    grid-column: 1 / 6;
+    margin-top: var(--space-6);
+  }
+
+  .slotE {
+    grid-column: 7 / 13;
+  }
+
+  .slotF {
+    grid-column: 5 / 11;
+    margin-top: var(--space-8);
+  }
+
+  .slotG {
+    grid-column: 2 / 7;
+  }
+
+  .slotH {
+    grid-column: 8 / 13;
+    margin-top: var(--space-4);
+  }
+
+  .slotI {
+    grid-column: 4 / 10;
+  }
+}

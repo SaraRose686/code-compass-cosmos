@@ -14,7 +14,7 @@
 
 import type { ReactNode } from 'react';
 
-import type { CardDrift, Tone } from '../../types';
+import type { CardDrift, FloatPhase, Tone } from '../../types';
 
 import styles from './Card.module.css';
 
@@ -23,7 +23,7 @@ export interface CardProps {
   tone?: Tone | 'none';
   drift?: CardDrift;
   floating?: boolean;
-  floatPhase?: 0 | 1 | 2;
+  floatPhase?: FloatPhase;
   interactive?: boolean;
   className?: string;
   children: ReactNode;

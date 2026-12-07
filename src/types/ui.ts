@@ -19,3 +19,5 @@ export type ButtonVariant = 'primary' | 'secondary' | 'ghost';
 export type ButtonSize = 'sm' | 'md';
 
 export type CardDrift = 'none' | 'up' | 'down';
+
+export type FloatPhase = 0 | 1 | 2 | 3;

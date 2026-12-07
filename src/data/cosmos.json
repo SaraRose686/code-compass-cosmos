@@ -1,0 +1,54 @@
+{
+  "featuredDates": [
+    { "date": "2022-07-12", "label": "JWST Carina Cliffs", "tag": "JWST" },
+    { "date": "2022-10-20", "label": "Pillars of Creation", "tag": "JWST" },
+    { "date": "2020-04-24", "label": "Hubble Cosmic Reef", "tag": "HUBBLE" },
+    { "date": "2019-09-15", "label": "Cassini Saturn Rings", "tag": "CASSINI" }
+  ],
+  "archiveEntries": [
+    {
+      "date": "2022-07-12",
+      "title": "Cosmic Cliffs in the Carina Nebula",
+      "explanation": "What looks much like craggy mountains on a moonlit evening is actually the edge of a nearby, young, star-forming region NGC 3324 in the Carina Nebula. Captured in infrared light by NASA's James Webb Space Telescope, this image reveals previously obscured areas of star birth carved out by intense ultraviolet radiation and stellar winds.",
+      "url": "https://science.nasa.gov/mission/webb/",
+      "permalink": "https://science.nasa.gov/mission/webb/",
+      "hdurl": "https://images-assets.nasa.gov/image/carina_nebula/carina_nebula~medium.jpg",
+      "media_type": "image",
+      "copyright": "NASA, ESA, CSA, STScI",
+      "alt": "Glowing amber ridges of cosmic dust and gas along the edge of NGC 3324 sparkling with newly formed stars."
+    },
+    {
+      "date": "2022-10-20",
+      "title": "Pillars of Creation in Near-Infrared",
+      "explanation": "Newly formed stars are the scene-stealers in this near-infrared image of the Pillars of Creation from NASA's James Webb Space Telescope. Located 6,500 light-years away in the Eagle Nebula (M16), semi-transparent columns of cool interstellar gas and dust glow with crimson knots where collapsing cores ignite into young stars.",
+      "url": "https://science.nasa.gov/mission/webb/",
+      "permalink": "https://science.nasa.gov/mission/webb/",
+      "hdurl": "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e000842/GSFC_20171208_Archive_e000842~medium.jpg",
+      "media_type": "image",
+      "copyright": "NASA, ESA, CSA, STScI",
+      "alt": "Towering columns of interstellar gas and dust illuminated by newborn stars in the Eagle Nebula."
+    },
+    {
+      "date": "2020-04-24",
+      "title": "The Cosmic Reef: NGC 2014 and NGC 2020",
+      "explanation": "Released to celebrate the 30th anniversary of the Hubble Space Telescope, this portrait of giant red nebula NGC 2014 and its smaller blue neighbor NGC 2020 resembles an undersea coral reef. Both star-forming regions reside in the Large Magellanic Cloud, a satellite galaxy of the Milky Way located 163,000 light-years away.",
+      "url": "https://science.nasa.gov/mission/hubble/",
+      "permalink": "https://science.nasa.gov/mission/hubble/",
+      "hdurl": "https://images-assets.nasa.gov/image/hubble-observes-one-of-a-kind-star-nicknamed-nasty_17754652960_o/hubble-observes-one-of-a-kind-star-nicknamed-nasty_17754652960_o~medium.jpg",
+      "media_type": "image",
+      "copyright": "NASA, ESA, STScI",
+      "alt": "Luminous nebula clouds and hot young stars captured by the Hubble Space Telescope."
+    },
+    {
+      "date": "2019-09-15",
+      "title": "Saturn's Rings and Moons from Cassini",
+      "explanation": "Captured in natural color by NASA's robotic Cassini spacecraft while orbiting Saturn, the gas giant's sweeping ring system casts intricate geometric shadows across its golden cloud tops. Tiny icy moons orbit near the outer F ring, sculpting ripples through gravitational resonance.",
+      "url": "https://science.nasa.gov/mission/cassini/",
+      "permalink": "https://science.nasa.gov/mission/cassini/",
+      "hdurl": "https://images-assets.nasa.gov/image/PIA06193/PIA06193~medium.jpg",
+      "media_type": "image",
+      "copyright": "NASA, JPL-Caltech, Space Science Institute",
+      "alt": "Golden-banded Saturn illuminated from the side with its broad concentric ring system casting dark shadows across the planet."
+    }
+  ]
+}
