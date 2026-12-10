@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" fill="none">
+  <defs>
+    <linearGradient id="emblemGrad" x1="10" y1="10" x2="70" y2="70" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2dd4bf" />
+      <stop offset="0.5" stop-color="#60a5fa" />
+      <stop offset="1" stop-color="#be9ef2" />
+    </linearGradient>
+    <linearGradient id="frameGrad" x1="0" y1="0" x2="80" y2="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60a5fa" />
+      <stop offset="1" stop-color="#be9ef2" />
+    </linearGradient>
+  </defs>
+
+  
+  <circle cx="40" cy="40" r="38.5" fill="#090a14" stroke="url(#frameGrad)" stroke-width="3" />
+
+  
+  <circle cx="40" cy="40" r="31" stroke="url(#emblemGrad)" stroke-width="2" stroke-dasharray="4 3" />
+
+  
+  <circle cx="40" cy="40" r="20" stroke="rgba(248, 250, 252, 0.25)" stroke-width="1.25" />
+
+  
+  <polygon points="40,10 45,35 70,40 45,45 40,70 35,45 10,40 35,35" fill="url(#emblemGrad)" />
+
+  
+  <circle cx="40" cy="40" r="4" fill="#090a14" />
+</svg>
