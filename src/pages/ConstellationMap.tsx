@@ -24,6 +24,7 @@ import type {
 
 import { ConstellationCanvas, ConstellationCard } from '../components/constellations';
 import { Badge, Card, PageHeader } from '../components/ui';
+import { Sep } from '../components/ui/Sep';
 import constellationsData from '../data/constellations.json';
 import pageHeadersData from '../data/pageHeaders.json';
 
@@ -113,8 +114,11 @@ export default function ConstellationMap() {
               {selectedConstellation.name}
             </h2>
             <p className={styles.inspectorSub}>
-              &ldquo;{selectedConstellation.latinMeaning}&rdquo; &bull;{' '}
+              &ldquo;{selectedConstellation.latinMeaning}&rdquo;
+              <Sep />
               {selectedConstellation.seasonLabel}
+              <Sep />
+              {selectedConstellation.location}
             </p>
 
             <p className={styles.inspectorSummary}>{selectedConstellation.summary}</p>
@@ -131,7 +135,12 @@ export default function ConstellationMap() {
               <div className={styles.telemetryRow}>
                 <dt className={styles.telemetryLabel}>NOTABLE DEEP-SKY TARGETS</dt>
                 <dd className={styles.telemetryValue}>
-                  {selectedConstellation.deepSkyObjects.join(' • ')}
+                  {selectedConstellation.deepSkyObjects.map((dso, index) => (
+                    <span key={dso}>
+                      {index > 0 && <Sep />}
+                      {dso}
+                    </span>
+                  ))}
                 </dd>
               </div>
             </dl>

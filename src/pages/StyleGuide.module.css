@@ -41,7 +41,7 @@
 .sectorTag {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  color: var(--text-muted);
+  color: var(--text-secondary);
   letter-spacing: 0.08em;
 }
 
@@ -167,7 +167,7 @@
 .cardCoord {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  color: var(--text-muted);
+  color: var(--text-secondary);
 }
 
 .cardTitle {

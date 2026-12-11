@@ -4,6 +4,12 @@
  * Author:       Sara Orion
  * Description:  Internal layout, badge row, and expandable architecture notes
  *               drawer styles for individual Code Journey milestone cards.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
  */
 
 .milestoneCard {

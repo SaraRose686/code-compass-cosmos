@@ -15,13 +15,21 @@
 
 import { Link, useLocation } from 'react-router-dom';
 
-import type { NavItem } from '../../types';
+import type { ExternalBeacon, NavItem } from '../../types';
 
+import contactData from '../../data/contact.json';
 import navigationData from '../../data/navigation.json';
+import { Sep } from '../ui/Sep';
 
 import styles from './Footer.module.css';
 
 const navItems = navigationData as NavItem[];
+const beacons = (contactData as { beacons: ExternalBeacon[] }).beacons;
+
+const githubUrl =
+  beacons.find((b) => b.code.startsWith('GH'))?.url ?? 'https://github.com/SaraRose686';
+const linkedinUrl =
+  beacons.find((b) => b.code.startsWith('LI'))?.url ?? 'https://www.linkedin.com/in/saraorion/';
 
 export function Footer() {
   const { pathname } = useLocation();
@@ -30,7 +38,15 @@ export function Footer() {
     <footer className={styles.footer}>
       <div className={styles.inner}>
         <p className={styles.credit}>
-          &copy; {new Date().getFullYear()} Code / Compass / Cosmos &bull; BU MET CS601 Portfolio
+          &copy; 2026
+          <Sep />
+          Code
+          <Sep>/</Sep>
+          Compass
+          <Sep>/</Sep>
+          Cosmos
+          <Sep />
+          BU MET CS601 Portfolio
         </p>
 
         <p className={styles.telemetry} aria-live="polite">
@@ -38,25 +54,16 @@ export function Footer() {
         </p>
 
         <div className={styles.links}>
-          <a href="https://github.com" target="_blank" rel="noreferrer" className={styles.extLink}>
+          <a href={githubUrl} target="_blank" rel="noreferrer" className={styles.extLink}>
             GitHub
           </a>
-          <span aria-hidden="true" className={styles.sep}>
-            /
-          </span>
-          <a
-            href="https://www.linkedin.com"
-            target="_blank"
-            rel="noreferrer"
-            className={styles.extLink}
-          >
+          <Sep />
+          <a href={linkedinUrl} target="_blank" rel="noreferrer" className={styles.extLink}>
             LinkedIn
           </a>
-          <span aria-hidden="true" className={styles.sep}>
-            /
-          </span>
+          <Sep />
           <Link to="/style-guide" className={styles.devLink} title="Open Design System Sandbox">
-            Tokens
+            Design System
           </Link>
         </div>
       </div>

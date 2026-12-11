@@ -208,8 +208,8 @@ export default function CompassLog() {
         <div className={styles.controlsSlot}>
           <Card as="div" tone="celestial" drift="down" className={styles.controlsCard}>
             <div className={styles.cardTopRow}>
-              <Badge variant="celestial">HTML5 GEOLOCATION // ORIGIN CALIBRATION</Badge>
-              <span className={styles.monoTag}>PERSISTED // LOCALSTORAGE</span>
+              <Badge variant="celestial">HTML5 GEOLOCATION</Badge>
+              <span className={styles.monoTag}>ORIGIN CALIBRATION</span>
             </div>
 
             <h2 id="observer-console-heading" className={styles.controlsTitle}>

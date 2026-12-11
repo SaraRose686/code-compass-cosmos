@@ -36,6 +36,7 @@ export interface ConstellationEntry {
   latinMeaning: string;
   season: SkySeason;
   seasonLabel: string;
+  location: string;
   brightestStar: string;
   spectralType: string;
   deepSkyObjects: string[];

@@ -2,7 +2,7 @@
  * Course:       CS 601 - Front-End Web Development
  * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
  * Author:       Sara Orion
- * Description:  TypeScript interfaces for Launchpad hero telemetry, orbital sector
+ * Description:  TypeScript interfaces for Mission Deck hero telemetry, orbital sector
  *               cards, and portfolio timeline/project entries.
  *
  * AI Disclosure & Attribution:

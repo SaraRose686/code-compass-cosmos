@@ -15,37 +15,42 @@
 
 import { useState, type ChangeEvent, type SubmitEvent } from 'react';
 
-import type { PageHeadersMap } from '../types';
+import type {
+  ContactFieldName,
+  ContactFormErrors,
+  ContactFormValues,
+  ExternalBeacon,
+  PageHeadersMap,
+  SubjectOption,
+} from '../types';
 
 import { Badge, Button, Card, PageHeader } from '../components/ui';
+import { Sep } from '../components/ui/Sep';
+import contactData from '../data/contact.json';
 import pageHeadersData from '../data/pageHeaders.json';
 
 import styles from './Contact.module.css';
 
-const pageHeaders = pageHeadersData as PageHeadersMap;
-const header = pageHeaders.contact;
-
-interface ContactFormValues {
-  name: string;
-  email: string;
-  subject: string;
-  message: string;
+interface ContactContent {
+  subjects: SubjectOption[];
+  beacons: ExternalBeacon[];
 }
 
-type FieldName = keyof ContactFormValues;
-type FormErrors = Partial<Record<FieldName, string>>;
+const pageHeaders = pageHeadersData as PageHeadersMap;
+const header = pageHeaders.contact;
+const contactContent = contactData as ContactContent;
 
 const INITIAL_VALUES: ContactFormValues = {
   name: '',
   email: '',
-  subject: 'Portfolio Inquiry',
+  subject: contactContent.subjects[0]?.value ?? 'Professional Inquiry',
   message: '',
 };
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-function validateFields(values: ContactFormValues): FormErrors {
-  const errors: FormErrors = {};
+function validateFields(values: ContactFormValues): ContactFormErrors {
+  const errors: ContactFormErrors = {};
 
   if (values.name.trim().length < 2) {
     errors.name = 'Please enter your name or callsign (at least 2 characters).';
@@ -70,13 +75,12 @@ function validateFields(values: ContactFormValues): FormErrors {
 
 export default function Contact() {
   const [values, setValues] = useState<ContactFormValues>(INITIAL_VALUES);
-  const [touched, setTouched] = useState<Partial<Record<FieldName, boolean>>>({});
+  const [touched, setTouched] = useState<Partial<Record<ContactFieldName, boolean>>>({});
   const [submittedData, setSubmittedData] = useState<ContactFormValues | null>(null);
 
   const errors = validateFields(values);
   const isFormValid = Object.keys(errors).length === 0;
 
-  // Live readiness flags for the Signal Diagnostics HUD pod
   const checks = [
     { id: 'name', label: 'Callsign (Name)', ready: !errors.name },
     { id: 'email', label: 'Return Frequency (Email)', ready: !errors.email },
@@ -91,14 +95,13 @@ export default function Contact() {
     setValues((prev) => ({ ...prev, [name]: value }));
   };
 
-  const handleBlur = (field: FieldName) => {
+  const handleBlur = (field: ContactFieldName) => {
     setTouched((prev) => ({ ...prev, [field]: true }));
   };
 
   const handleSubmit = (event: SubmitEvent<HTMLFormElement>) => {
     event.preventDefault();
 
-    // Mark all fields touched so any remaining validation errors display
     setTouched({
       name: true,
       email: true,
@@ -136,7 +139,11 @@ export default function Contact() {
           <Card tone="nebula" className={styles.formCard}>
             <div className={styles.podHeader}>
               <Badge variant="nebula">TRANSMISSION TERMINAL</Badge>
-              <span className={styles.podMeta}>ENC // TLS-READY</span>
+              <span className={styles.podMeta}>
+                ENC
+                <Sep />
+                TLS-READY
+              </span>
             </div>
 
             <h2 id="comms-form-heading" className={styles.podTitle}>
@@ -147,7 +154,11 @@ export default function Contact() {
               <div className={styles.successBox} role="status" aria-live="polite">
                 <div className={styles.successHeader}>
                   <Badge variant="aurora">✓ SIGNAL TRANSMITTED</Badge>
-                  <span className={styles.podMeta}>ACK // 200 OK</span>
+                  <span className={styles.podMeta}>
+                    ACK
+                    <Sep />
+                    200 OK
+                  </span>
                 </div>
                 <h3 className={styles.successTitle}>Thank you, {submittedData.name.trim()}!</h3>
                 <p className={styles.successText}>
@@ -219,7 +230,7 @@ export default function Contact() {
                   )}
                 </div>
 
-                {/* Field 3: Subject */}
+                {/* Field 3: Subject (from contact.json) */}
                 <div className={styles.field}>
                   <label htmlFor="contact-subject" className={styles.label}>
                     Transmission Channel <span className={styles.required}>*</span>
@@ -237,14 +248,11 @@ export default function Contact() {
                     }
                     className={styles.input}
                   >
-                    <option value="Portfolio Inquiry">Portfolio / Engineering Opportunity</option>
-                    <option value="CS601 Coursework Feedback">
-                      BU MET CS601 Coursework Feedback
-                    </option>
-                    <option value="Astronomy & Dark-Sky Chat">
-                      Astronomy &amp; Dark-Sky Stargazing
-                    </option>
-                    <option value="General Transmission">General Transmission</option>
+                    {contactContent.subjects.map((option) => (
+                      <option key={option.value} value={option.value}>
+                        {option.label}
+                      </option>
+                    ))}
                   </select>
                   {touched.subject && errors.subject && (
                     <span id="contact-subject-error" role="alert" className={styles.errorText}>
@@ -289,7 +297,7 @@ export default function Contact() {
 
                 <div className={styles.submitRow}>
                   <Button type="submit" variant="primary" tone="aurora">
-                    Transmit Signal →
+                    Transmit Signal &rarr;
                   </Button>
                   <span className={styles.hintText}>All fields marked * are required.</span>
                 </div>
@@ -333,7 +341,11 @@ export default function Contact() {
           <Card tone="celestial" drift="down" floating floatPhase={2}>
             <div className={styles.podHeader}>
               <Badge variant="celestial">DIRECT CHANNELS</Badge>
-              <span className={styles.podMeta}>38&deg;32&prime;N // 121&deg;14&prime;W</span>
+              <span className={styles.podMeta}>
+                38&deg;32&prime;N
+                <Sep />
+                121&deg;14&prime;W
+              </span>
             </div>
 
             <h2 id="direct-links-heading" className={styles.sideTitle}>
@@ -346,28 +358,20 @@ export default function Contact() {
             </p>
 
             <ul className={styles.beaconList}>
-              <li>
-                <a
-                  href="https://github.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className={styles.beaconLink}
-                >
-                  <span className={styles.beaconCode}>GH //</span>
-                  <span>GitHub Repository &amp; Source</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://www.linkedin.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className={styles.beaconLink}
-                >
-                  <span className={styles.beaconCode}>IN //</span>
-                  <span>LinkedIn Engineering Profile</span>
-                </a>
-              </li>
+              {contactContent.beacons.map((beacon) => (
+                <li key={beacon.code}>
+                  <a
+                    href={beacon.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className={styles.beaconLink}
+                  >
+                    <span className={styles.beaconCode}>{beacon.code}</span>
+                    <Sep />
+                    <span>{beacon.label}</span>
+                  </a>
+                </li>
+              ))}
             </ul>
           </Card>
         </aside>

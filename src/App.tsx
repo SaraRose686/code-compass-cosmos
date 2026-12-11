@@ -12,49 +12,19 @@
  * assistance from Google Gemini.
  */
 
-import { useEffect } from 'react';
-import { Route, Routes, useLocation } from 'react-router-dom';
+import { Route, Routes } from 'react-router-dom';
 
-import { AppShell } from './components/layout/AppShell';
-import { Button, Card, PageHeader } from './components/ui';
-import CodeJourney from './pages/CodeJourney';
-import CompassLog from './pages/CompassLog';
-import ConstellationMap from './pages/ConstellationMap';
-import Contact from './pages/Contact';
-import CosmosVault from './pages/CosmosVault';
-import Home from './pages/Home';
-import StyleGuide from './pages/StyleGuide';
-
-function ScrollToTop() {
-  const { pathname } = useLocation();
-
-  useEffect(() => {
-    window.scrollTo(0, 0);
-  }, [pathname]);
-
-  return null;
-}
-
-function NotFoundPage() {
-  return (
-    <section aria-labelledby="not-found-heading">
-      <PageHeader
-        eyebrow="ERR // 404"
-        eyebrowVariant="starlight"
-        title="Sector Coordinates Uncharted"
-        subtitle="The requested trajectory does not match any active module in this system."
-      />
-      <Card tone="nebula">
-        <p style={{ marginBottom: '1rem' }}>
-          Return to the Core Launchpad to reorient your navigation telemetry.
-        </p>
-        <Button to="/" variant="primary" tone="aurora">
-          Return to Core →
-        </Button>
-      </Card>
-    </section>
-  );
-}
+import { AppShell, ScrollToTop } from './components/layout/';
+import {
+  CodeJourney,
+  CompassLog,
+  ConstellationMap,
+  Contact,
+  CosmosVault,
+  Home,
+  NotFound,
+  StyleGuide,
+} from './pages';
 
 export default function App() {
   return (
@@ -70,7 +40,7 @@ export default function App() {
           <Route path="/constellations" element={<ConstellationMap />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/style-guide" element={<StyleGuide />} />
-          <Route path="*" element={<NotFoundPage />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </AppShell>
     </>

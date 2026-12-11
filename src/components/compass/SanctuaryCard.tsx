@@ -17,6 +17,7 @@ import type { BearingTelemetry, DarkSkySanctuary } from '../../types';
 
 import { formatCoordinatePair } from '../../utils/geoMath';
 import { Badge, Button, Card } from '../ui';
+import { Sep } from '../ui/Sep';
 
 import styles from './SanctuaryCard.module.css';
 
@@ -39,7 +40,7 @@ export function SanctuaryCard({
     <article className={className} aria-labelledby={`sanctuary-${sanctuary.id}-title`}>
       <Card
         as="div"
-        tone={isLocked ? 'aurora' : sanctuary.tone}
+        tone={sanctuary.tone}
         drift={sanctuary.drift}
         floating
         floatPhase={sanctuary.floatPhase}
@@ -47,17 +48,20 @@ export function SanctuaryCard({
         className={`${styles.sanctuaryCard} ${isLocked ? styles.lockedCard : ''}`.trim()}
       >
         <div className={styles.headerRow}>
-          <Badge variant={isLocked ? 'aurora' : sanctuary.tone}>
-            {sanctuary.sectorCode} &bull; BORTLE {sanctuary.bortleClass}
+          <Badge variant={sanctuary.tone}>
+            {sanctuary.sectorCode} // BORTLE {sanctuary.bortleClass}
           </Badge>
           <span className={styles.vectorBadge}>
-            {telemetry.distanceMiles.toLocaleString()} mi &bull; {telemetry.bearingDegrees}&deg;{' '}
-            {telemetry.cardinalDirection}
+            {telemetry.distanceMiles.toLocaleString()} mi
+            <Sep />
+            {telemetry.bearingDegrees}&deg;&nbsp;{telemetry.cardinalDirection}
           </span>
         </div>
 
         <p className={styles.metaLine}>
-          <strong>{sanctuary.region}</strong> &bull; {sanctuary.designation}
+          <strong>{sanctuary.region}</strong>
+          <Sep />
+          {sanctuary.designation}
         </p>
 
         <h3 id={`sanctuary-${sanctuary.id}-title`} className={styles.title}>
@@ -80,7 +84,9 @@ export function SanctuaryCard({
 
         <div className={styles.footerRow}>
           <span className={styles.coordsText}>
-            {formatCoordinatePair(sanctuary)} &bull; Peak: {sanctuary.bestSeason}
+            {formatCoordinatePair(sanctuary)}
+            <Sep />
+            Peak: {sanctuary.bestSeason}
           </span>
 
           <div className={styles.actions}>

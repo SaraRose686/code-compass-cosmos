@@ -1,0 +1,18 @@
+/**
+* Course: CS 601 - Front-End Web Development
+* Assignment: Term Project - Code, Compass, Cosmos Portfolio
+* Author: Sara Orion
+* Description:  Scoped CSS Module styling for the decorative inline separator
+*               primitive, muted token color, and horizontal spacing.
+*
+* AI Disclosure & Attribution:
+* Architectural direction, visual design tokens, wireframe layouts, and content
+* specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+* module boilerplate, and accessibility attribute patterns generated with
+* assistance from Google Gemini.
+*/
+
+.sep {
+  color: var(--text-muted);
+  margin-inline: 0.45em;
+}

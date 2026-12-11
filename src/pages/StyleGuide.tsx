@@ -16,6 +16,7 @@
 import { useState } from 'react';
 
 import { Badge, Button, Card, PageHeader } from '../components/ui';
+import { Sep } from '../components/ui/Sep';
 import { type Tone } from '../types';
 
 import styles from './StyleGuide.module.css';
@@ -88,7 +89,11 @@ export default function StyleGuide() {
           <h2 id="sg-palette" className={styles.sectionTitle}>
             01. Surface, Text &amp; Jewel Glow Tokens
           </h2>
-          <span className={styles.sectorTag}>SEC // TOKENS-01</span>
+          <span className={styles.sectorTag}>
+            SEC
+            <Sep />
+            TOKENS-01
+          </span>
         </div>
 
         <div className={styles.swatchGrid}>
@@ -115,13 +120,17 @@ export default function StyleGuide() {
           <h2 id="sg-controls" className={styles.sectionTitle}>
             02. Typography Pairing &amp; Decoupled Controls
           </h2>
-          <span className={styles.sectorTag}>SEC // CONTROLS-02</span>
+          <span className={styles.sectorTag}>
+            SEC
+            <Sep />
+            CONTROLS-02
+          </span>
         </div>
 
         <div className={styles.specimenLayout}>
           <Card tone="nebula" floating={floatEnabled}>
             <div className={styles.typeStack}>
-              <Badge variant="nebula">Exo 2 • 600 • 0.01em</Badge>
+              <Badge variant="nebula">Exo 2 // 600 // 0.01em</Badge>
               <h3 className={styles.displaySample}>
                 Charting 20 Years of Web Architecture &amp; Deep-Sky Telemetry
               </h3>
@@ -131,7 +140,7 @@ export default function StyleGuide() {
                 below.
               </p>
               <p className={styles.monoSample}>
-                38.5891° N, 121.3027° W • BORTLE CLASS 3 • ALT +42.8°
+                38.5891° N, 121.3027° W // BORTLE CLASS 3 // ALT +42.8°
               </p>
             </div>
           </Card>
@@ -175,14 +184,22 @@ export default function StyleGuide() {
           <h2 id="sg-pillars" className={styles.sectionTitle}>
             03. Staggered Zero-G Grid (Home.tsx Layout Concept)
           </h2>
-          <span className={styles.sectorTag}>SEC // ORBIT-03</span>
+          <span className={styles.sectorTag}>
+            SEC
+            <Sep />
+            ORBIT-03
+          </span>
         </div>
 
         <div className={styles.staggeredGrid}>
           <Card tone="aurora" drift="up" floating={floatEnabled} floatPhase={0} interactive>
             <div className={styles.cardHeader}>
-              <Badge variant="aurora">01 • Code</Badge>
-              <span className={styles.cardCoord}>MOD // 01</span>
+              <Badge variant="aurora">01 // Code</Badge>
+              <span className={styles.cardCoord}>
+                MOD
+                <Sep />
+                01
+              </span>
             </div>
             <h3 className={styles.cardTitle}>Code Journey</h3>
             <p className={styles.cardText}>
@@ -196,8 +213,12 @@ export default function StyleGuide() {
 
           <Card tone="nebula" drift="down" floating={floatEnabled} floatPhase={1} interactive>
             <div className={styles.cardHeader}>
-              <Badge variant="nebula">02 • Cosmos</Badge>
-              <span className={styles.cardCoord}>MOD // 02</span>
+              <Badge variant="nebula">02 // Cosmos</Badge>
+              <span className={styles.cardCoord}>
+                MOD
+                <Sep />
+                02
+              </span>
             </div>
             <h3 className={styles.cardTitle}>Cosmos Vault &amp; Stars</h3>
             <p className={styles.cardText}>
@@ -211,8 +232,12 @@ export default function StyleGuide() {
 
           <Card tone="celestial" drift="none" floating={floatEnabled} floatPhase={2} interactive>
             <div className={styles.cardHeader}>
-              <Badge variant="celestial">03 • Compass</Badge>
-              <span className={styles.cardCoord}>MOD // 03</span>
+              <Badge variant="celestial">03 // Compass</Badge>
+              <span className={styles.cardCoord}>
+                MOD
+                <Sep />
+                03
+              </span>
             </div>
             <h3 className={styles.cardTitle}>Dark-Sky Compass Log</h3>
             <p className={styles.cardText}>
@@ -232,7 +257,11 @@ export default function StyleGuide() {
           <h2 id="sg-split" className={styles.sectionTitle}>
             04. Asymmetric Split Layout (APOD / Contact Concept)
           </h2>
-          <span className={styles.sectorTag}>SEC // TELEMETRY-04</span>
+          <span className={styles.sectorTag}>
+            SEC
+            <Sep />
+            TELEMETRY-04
+          </span>
         </div>
 
         <div className={styles.asymmetricGrid}>

@@ -16,6 +16,7 @@
 import type { ConstellationEntry } from '../../types';
 
 import { Badge, Button, Card } from '../ui';
+import { Sep } from '../ui/Sep';
 
 import styles from './ConstellationCard.module.css';
 
@@ -47,11 +48,17 @@ export function ConstellationCard({
           <Badge variant={isSelected ? 'aurora' : constellation.tone}>
             {constellation.iauCode}
           </Badge>
-          <span className={styles.seasonTag}>{constellation.seasonLabel}</span>
+          <span className={styles.seasonTag}>
+            {constellation.seasonLabel}
+            <Sep />
+            {constellation.location}
+          </span>
         </div>
 
         <p className={styles.latinLine}>
-          &ldquo;{constellation.latinMeaning}&rdquo; &bull; Alpha:{' '}
+          &ldquo;{constellation.latinMeaning}&rdquo;
+          <Sep />
+          Alpha:&nbsp;
           <strong>{constellation.brightestStar}</strong>
         </p>
 

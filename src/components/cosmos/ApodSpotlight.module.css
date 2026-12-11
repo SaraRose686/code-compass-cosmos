@@ -1,3 +1,17 @@
+/**
+* Course: CS 601 - Front-End Web Development
+* Assignment: Term Project - Code, Compass, Cosmos Portfolio
+* Author: Sara Orion
+* Description:  Scoped CSS Module styles for the featured NASA APOD viewer,
+*               date navigation controls, media frame, and telemetry metadata.
+*
+* AI Disclosure & Attribution:
+* Architectural direction, visual design tokens, wireframe layouts, and content
+* specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+* module boilerplate, and accessibility attribute patterns generated with
+* assistance from Google Gemini.
+*/
+
 .spotlightCard {
   display: flex;
   flex-direction: column;
@@ -22,7 +36,7 @@
 .dateTag {
   font-family: var(--font-mono);
   font-size: var(--text-xs);
-  color: var(--text-muted);
+  color: var(--text-secondary);
   letter-spacing: 0.06em;
 }
 

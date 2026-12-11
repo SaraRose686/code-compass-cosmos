@@ -19,6 +19,7 @@ import { Link, NavLink } from 'react-router-dom';
 import type { NavItem } from '../../types';
 
 import navigationData from '../../data/navigation.json';
+import { Sep } from '../ui/Sep';
 
 import styles from './Header.module.css';
 
@@ -54,12 +55,15 @@ export function Header() {
           to="/"
           className={styles.brand}
           onClick={closeDrawer}
-          aria-label="code-compass-cosmos — Return to Launchpad"
+          aria-label="code-compass-cosmos — Return to Mission Deck"
         >
           <span className={styles.brandDot} aria-hidden="true" />
           <span className={styles.brandText}>
-            CODE<span className={styles.brandSep}> // </span>COMPASS
-            <span className={styles.brandSep}> // </span>COSMOS
+            CODE
+            <Sep />
+            COMPASS
+            <Sep />
+            COSMOS
           </span>
         </Link>
 

@@ -1,3 +1,17 @@
+/**
+* Course: CS 601 - Front-End Web Development
+* Assignment: Term Project - Code, Compass, Cosmos Portfolio
+* Author: Sara Orion
+* Description:  Scoped CSS Module 13-column grid layout, compass HUD placement,
+*               and dark-sky sanctuary grid for the 03 Compass sector page.
+*
+* AI Disclosure & Attribution:
+* Architectural direction, visual design tokens, wireframe layouts, and content
+* specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+* module boilerplate, and accessibility attribute patterns generated with
+* assistance from Google Gemini.
+*/
+
 .page {
   display: flex;
   flex-direction: column;

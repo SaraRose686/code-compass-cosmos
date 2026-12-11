@@ -60,10 +60,6 @@
   text-decoration: underline;
 }
 
-.sep {
-  color: var(--text-muted);
-}
-
 .devLink {
   background: none;
   border: none;

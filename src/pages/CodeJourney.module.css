@@ -1,10 +1,16 @@
 /**
- * Course:       CS 601 - Front-End Web Development
- * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
- * Author:       Sara Orion
- * Description:  Page-level 13-column prime grid placement, diagonal comparison
- *               offsets, and HUD era filter controls for CodeJourney.
- */
+* Course: CS 601 - Front-End Web Development
+* Assignment: Term Project - Code, Compass, Cosmos Portfolio
+* Author: Sara Orion
+* Description:  Scoped CSS Module 13-column grid layout, era filter bar, and
+*               responsive slot placement for the 02 Code sector page.
+*
+* AI Disclosure & Attribution:
+* Architectural direction, visual design tokens, wireframe layouts, and content
+* specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+* module boilerplate, and accessibility attribute patterns generated with
+* assistance from Google Gemini.
+*/
 
 .page {
   display: flex;

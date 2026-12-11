@@ -3,14 +3,14 @@
     "eyebrow": "01 // CORE",
     "courseBadge": "BU MET CS601",
     "title": "Charting Two Decades of Code, Compass & Cosmos",
-    "bio": "Welcome to the Explorer's Hub—a personal engineering portfolio bridging twenty years of software evolution with amateur astronomy and dark-sky navigation. Built from the ground up with semantic HTML5, TypeScript, React, and pure CSS Modules.",
+    "bio": "Welcome to the Mission Deck—a personal engineering portfolio bridging twenty years of software evolution with amateur astronomy and dark-sky navigation. Built from the ground up with semantic HTML5, TypeScript, React, and pure CSS Modules.",
     "telemetry": [
       { "label": "TIMELINE", "value": "2006 — 2026" },
       { "label": "ARCHITECTURE", "value": "React + TS + Pure CSS" },
       { "label": "ACTIVE SECTORS", "value": "05 Modules Online" }
     ],
     "primaryCta": { "label": "Start at Code Journey", "target": "code" },
-    "secondaryCta": { "label": "Open Dark-Sky Compass", "target": "compass" },
+    "secondaryCta": { "label": "Jump to Dark-Sky Compass", "target": "compass" },
     "floatPhase": 3
   },
   "sectors": [
@@ -18,8 +18,8 @@
       "id": "code",
       "sector": "02 // CODE",
       "title": "Code Journey",
-      "tagline": "2006 Tables → 2026 TypeScript",
-      "description": "Trace two decades of web architecture—comparing early HTML table layouts and FTP workflows against modern React, TypeScript, and CSS Grid systems.",
+      "tagline": "2006 C++ CLI → 2026 TypeScript",
+      "description": "Trace two decades of software engineering—comparing early C++ CLI layouts against modern React, TypeScript, and CSS Grid systems.",
       "cta": "Inspect Trajectory",
       "tone": "aurora",
       "drift": "up",
@@ -42,7 +42,7 @@
       "title": "Cosmos Vault",
       "tagline": "Live NASA APOD Telemetry",
       "description": "Query NASA’s Astronomy Picture of the Day archive by date, explore deep-space imagery, and bookmark favorite observations to local browser storage.",
-      "cta": "Open Vault",
+      "cta": "Explore Vault",
       "tone": "nebula",
       "drift": "none",
       "floatPhase": 2

@@ -17,6 +17,7 @@ import type { ApodEntry, TelemetrySource } from '../../types';
 
 import { resolveApodImageSrc } from '../../utils/nasaApod';
 import { Badge, Button, Card } from '../ui';
+import { Sep } from '../ui/Sep';
 
 import styles from './ApodSpotlight.module.css';
 
@@ -56,7 +57,11 @@ export function ApodSpotlight({
             </Badge>
             <Badge variant="neutral">{entry.media_type.toUpperCase()}</Badge>
           </div>
-          <span className={styles.dateTag}>EPOCH // {entry.date}</span>
+          <span className={styles.dateTag}>
+            EPOCH
+            <Sep />
+            {entry.date}
+          </span>
         </div>
 
         <h2 id="apod-spotlight-title" className={styles.title}>

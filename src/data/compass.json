@@ -126,7 +126,7 @@
       "highlights": ["North America Nebula", "Double Cluster", "Summer Triangle"],
       "summary": "High volcanic plateaus far removed from Central Valley haze deliver razor-sharp atmospheric seeing conditions during late-summer new moons.",
       "fieldNotes": "Bumpass Hell parking area and Devastated Area provide wide open sky access at over 8,000 feet.",
-      "tone": "celestial",
+      "tone": "aurora",
       "drift": "down",
       "floatPhase": 0
     },
@@ -145,7 +145,7 @@
       "highlights": ["Galactic Bulge", "Hercules Cluster", "Geminid Meteors"],
       "summary": "Surrounded by the Susquehannock State Forest on a 2,300-foot plateau, featuring a dedicated Astronomy Observation Field shielded by earthen berms.",
       "fieldNotes": "Strict red-light-only etiquette is enforced on the overnight astronomy field to protect dark adaptation.",
-      "tone": "nebula",
+      "tone": "aurora",
       "drift": "up",
       "floatPhase": 1
     },

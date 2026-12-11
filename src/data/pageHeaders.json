@@ -3,11 +3,11 @@
     "eyebrow": "02 // CODE TRAJECTORY",
     "eyebrowVariant": "aurora",
     "title": "Code Journey",
-    "subtitle": "Tracing twenty years of frontend engineering from 2006 CLI formatted text to modern TypeScript and CSS Grid."
+    "subtitle": "Tracing twenty years of software engineering from 2006 CLI formatted text to modern TypeScript and CSS Grid."
   },
   "compass": {
     "eyebrow": "03 // DARK-SKY COMPASS",
-    "eyebrowVariant": "aurora",
+    "eyebrowVariant": "celestial",
     "title": "Dark-Sky Compass",
     "subtitle": "Calculate Haversine distance and true bearing from your coordinates to certified International Dark Sky Parks."
   },
@@ -19,13 +19,13 @@
   },
   "constellations": {
     "eyebrow": "05 // CONSTELLATION MAP",
-    "eyebrowVariant": "celestial",
+    "eyebrowVariant": "aurora",
     "title": "Constellation Map",
     "subtitle": "Explore seasonal star patterns, star-line geometry, and celestial lore on an accessible SVG star chart."
   },
   "contact": {
     "eyebrow": "06 // COMMS UPLINK",
-    "eyebrowVariant": "nebula",
+    "eyebrowVariant": "starlight",
     "title": "Subspace Comms Console",
     "subtitle": "Open a direct channel to discuss frontend engineering, graduate research, or dark-sky astronomy."
   },

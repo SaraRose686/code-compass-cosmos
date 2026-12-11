@@ -1,6 +1,21 @@
+/**
+ * Course:       CS 601 - Front-End Web Development
+ * Assignment:   Term Project - Code, Compass, Cosmos Portfolio
+ * Author:       Sara Orion
+ * Description:  Career and academic milestone card displaying sector badges,
+ *               role context, architectural highlights, and technology stack tags.
+ *
+ * AI Disclosure & Attribution:
+ * Architectural direction, visual design tokens, wireframe layouts, and content
+ * specifications authored by Sara Orion. Initial TypeScript scaffolding, CSS Grid
+ * module boilerplate, and accessibility attribute patterns generated with
+ * assistance from Google Gemini.
+ */
+
 import type { TrajectoryMilestone } from '../../types';
 
 import { Badge, Button, Card } from '../ui';
+import { Sep } from '../ui/Sep';
 
 import styles from './MilestoneCard.module.css';
 
@@ -36,7 +51,9 @@ export function MilestoneCard({
         </div>
 
         <p className={styles.orgLine}>
-          <strong>{milestone.organization}</strong> &bull; {milestone.roleOrContext}
+          <strong>{milestone.organization}</strong>
+          <Sep />
+          {milestone.roleOrContext}
         </p>
 
         <h3 id={`milestone-${milestone.id}-title`} className={styles.milestoneTitle}>

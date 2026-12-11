@@ -1,12 +1,20 @@
 {
   "subjects": [
-    { "value": "Portfolio Inquiry", "label": "Portfolio / Engineering Opportunity" },
-    { "value": "CS601 Coursework Feedback", "label": "BU MET CS601 Coursework Feedback" },
+    { "value": "Professional Inquiry", "label": "Professional / Development Opportunity" },
+    { "value": "BU Coursework Feedback", "label": "BU MET MSSD Feedback" },
     { "value": "Astronomy & Dark-Sky Chat", "label": "Astronomy & Dark-Sky Stargazing" },
     { "value": "General Transmission", "label": "General Transmission" }
   ],
   "beacons": [
-    { "code": "GH //", "label": "GitHub Repository & Source", "url": "https://github.com" },
-    { "code": "IN //", "label": "LinkedIn Engineering Profile", "url": "https://www.linkedin.com" }
+    {
+      "code": "GH",
+      "label": "GitHub Repository & Source",
+      "url": "https://github.com/SaraRose686"
+    },
+    {
+      "code": "LI",
+      "label": "LinkedIn Professional Profile",
+      "url": "https://www.linkedin.com/in/saraorion/"
+    }
   ]
 }
