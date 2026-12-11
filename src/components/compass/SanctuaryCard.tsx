@@ -92,7 +92,7 @@ export function SanctuaryCard({
           <div className={styles.actions}>
             <Button
               variant={isLocked ? 'primary' : 'secondary'}
-              tone="aurora"
+              tone={sanctuary.tone}
               size="sm"
               aria-pressed={isLocked}
               onClick={() => onLockTarget(sanctuary.id)}
